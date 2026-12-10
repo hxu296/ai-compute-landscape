@@ -3,9 +3,9 @@
   "source_url": "https://epoch.ai/data/data_centers/data_centers.zip",
   "dataset_url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI)",
-  "retrieved_utc": "2026-11-19T21:29:47+00:00",
-  "now_date": "2026-11-19",
-  "response_sha256": "6d8745cba2cc7002922a8251463da7b2de639d6d018d2b174bcfe627cfd98e28",
+  "retrieved_utc": "2026-12-10T06:51:41+00:00",
+  "now_date": "2026-12-10",
+  "response_sha256": "8c6fa526c9b098ee2de6483e31e97adaf16067cfa175098d0b5d36fbd929be5d",
   "years": [
     "2025",
     "2026",
@@ -18,7 +18,7 @@
   "series_end": "2030-01-01",
   "unit": "MW facility power (Epoch \"Power (MW)\"); H100 equivalents as published by Epoch; capex_busd in billions of 2025 USD (Epoch \"Total capital cost\")",
   "method": "Epoch AI frontier data-center tracker, US sites (Country = United States). Each value is the latest dated observation or Epoch projection on or before the date: year end for 2025-2028, the retrieval date for \"now\"; \"final\" is the last projected level (to 2030). A site before its first observation counts 0 MW; a blank cell is skipped, not read as zero. State is parsed from the Address field (2-letter code or full state name). Where the address names none, a reviewed override applies only if the site's own Epoch \"Selected Sources\" text names the state (state_basis \"source text\") or the site name does unambiguously (\"site name\"); the supporting text is kept in state_evidence. Sites with no supported state keep state null and are listed in \"unlocated\". Power is Epoch facility power (\"Power (MW)\" in data_center_timelines.csv); the \"Current power (MW)\" column of data_centers.csv is IT power and is not used. Each site also carries \"series\": its facility MW at every dated change (latest observation on or before a date gives the level); dates after the retrieval date are Epoch projections. \"capex_busd\" and \"capex_series\" are Epoch's estimated total capital cost (compute + construction, billions of 2025 USD, rounded to 0.01) by the same rule; they are Epoch model estimates, not company-reported spend. A blank cell is skipped, not read as zero. Covers tracked frontier campuses only, not every data center. Planned levels are Epoch projections and can slip.",
-  "us_sites": 77,
+  "us_sites": 79,
   "unlocated": 1,
   "unlocated_sites": [
     "Anthropic Barber Lake"
@@ -37,30 +37,30 @@
   "states": {
     "TX": {
       "name": "Texas",
-      "sites": 13,
+      "sites": 14,
       "mw": {
         "2025": 805.0,
-        "2026": 2476.8,
-        "2027": 5462.3,
-        "2028": 8434.3,
-        "final": 8634.3,
-        "now": 2384.8
+        "2026": 2716.8,
+        "2027": 5702.3,
+        "2028": 8674.3,
+        "final": 8874.3,
+        "now": 2476.8
       },
       "h100e": {
         "2025": 678401,
-        "2026": 2204948,
-        "2027": 7393124,
-        "2028": 13705153,
-        "final": 13864705,
-        "now": 2033649
+        "2026": 2439410,
+        "2027": 7627586,
+        "2028": 13939615,
+        "final": 14099167,
+        "now": 2204948
       },
       "capex_busd": {
         "2025": 22.58,
-        "2026": 68.44,
-        "2027": 152.31,
-        "2028": 231.89,
-        "final": 236.89,
-        "now": 65.53
+        "2026": 74.8,
+        "2027": 158.67,
+        "2028": 238.25,
+        "final": 243.25,
+        "now": 68.44
       },
       "largest": "OpenAI Stargate Shackelford"
     },
@@ -102,7 +102,7 @@
         "2027": 3081.0,
         "2028": 3631.0,
         "final": 3631.0,
-        "now": 1795.0
+        "now": 2061.0
       },
       "h100e": {
         "2025": 844583,
@@ -110,7 +110,7 @@
         "2027": 3113728,
         "2028": 3947238,
         "final": 3947238,
-        "now": 1523711
+        "now": 1757514
       },
       "capex_busd": {
         "2025": 33.14,
@@ -118,7 +118,7 @@
         "2027": 92.38,
         "2028": 108.04,
         "final": 108.04,
-        "now": 55.19
+        "now": 62.96
       },
       "largest": "Meta Prometheus"
     },
@@ -131,7 +131,7 @@
         "2027": 2106.0,
         "2028": 3586.0,
         "final": 3586.0,
-        "now": 1485.0
+        "now": 1692.0
       },
       "h100e": {
         "2025": 471450,
@@ -139,7 +139,7 @@
         "2027": 2421258,
         "2028": 4890050,
         "final": 4890050,
-        "now": 1021561
+        "now": 1404583
       },
       "capex_busd": {
         "2025": 23.71,
@@ -147,9 +147,38 @@
         "2027": 65.64,
         "2028": 112.35,
         "final": 112.35,
-        "now": 46.02
+        "now": 52.57
       },
       "largest": "Anthropic-Amazon New Carlisle"
+    },
+    "TN": {
+      "name": "Tennessee",
+      "sites": 3,
+      "mw": {
+        "2025": 765.0,
+        "2026": 2219.0,
+        "2027": 2934.0,
+        "2028": 2934.0,
+        "final": 2934.0,
+        "now": 2219.0
+      },
+      "h100e": {
+        "2025": 553714,
+        "2026": 1850834,
+        "2027": 2497625,
+        "2028": 2497625,
+        "final": 2497625,
+        "now": 1850834
+      },
+      "capex_busd": {
+        "2025": 21.93,
+        "2026": 63.38,
+        "2027": 83.46,
+        "2028": 83.46,
+        "final": 83.46,
+        "now": 63.38
+      },
+      "largest": "Colossus 2"
     },
     "NM": {
       "name": "New Mexico",
@@ -180,92 +209,34 @@
       },
       "largest": "OpenAI Stargate New Mexico"
     },
-    "TN": {
-      "name": "Tennessee",
-      "sites": 3,
-      "mw": {
-        "2025": 765.0,
-        "2026": 1815.0,
-        "2027": 2604.0,
-        "2028": 2604.0,
-        "final": 2604.0,
-        "now": 1815.0
-      },
-      "h100e": {
-        "2025": 553714,
-        "2026": 1487014,
-        "2027": 2199495,
-        "2028": 2199495,
-        "final": 2199495,
-        "now": 1487014
-      },
-      "capex_busd": {
-        "2025": 21.93,
-        "2026": 52.02,
-        "2027": 74.18,
-        "2028": 74.18,
-        "final": 74.18,
-        "now": 52.02
-      },
-      "largest": "Colossus 2"
-    },
     "IA": {
       "name": "Iowa",
       "sites": 4,
       "mw": {
         "2025": 418.0,
-        "2026": 1244.0,
-        "2027": 2413.0,
-        "2028": 2413.0,
-        "final": 2413.0,
+        "2026": 1314.0,
+        "2027": 2623.0,
+        "2028": 2623.0,
+        "final": 2797.0,
         "now": 512.0
       },
       "h100e": {
         "2025": 301162,
-        "2026": 1115264,
-        "2027": 3332004,
-        "2028": 3332004,
-        "final": 3332004,
+        "2026": 1244800,
+        "2027": 4032611,
+        "2028": 4032611,
+        "final": 5145900,
         "now": 411319
       },
       "capex_busd": {
         "2025": 13.19,
-        "2026": 36.45,
-        "2027": 68.99,
-        "2028": 68.99,
-        "final": 68.99,
+        "2026": 38.64,
+        "2027": 75.62,
+        "2028": 75.62,
+        "final": 81.15,
         "now": 16.18
       },
       "largest": "QTS Cedar Rapids"
-    },
-    "LA": {
-      "name": "Louisiana",
-      "sites": 1,
-      "mw": {
-        "2025": 0.0,
-        "2026": 0.0,
-        "2027": 0.0,
-        "2028": 2203.0,
-        "final": 2203.0,
-        "now": 0.0
-      },
-      "h100e": {
-        "2025": 0,
-        "2026": 0,
-        "2027": 0,
-        "2028": 4142944,
-        "final": 4142944,
-        "now": 0
-      },
-      "capex_busd": {
-        "2025": 0.0,
-        "2026": 0.0,
-        "2027": 0.0,
-        "2028": 61.82,
-        "final": 61.82,
-        "now": 0.0
-      },
-      "largest": "Meta Hyperion"
     },
     "VA": {
       "name": "Virginia",
@@ -295,6 +266,35 @@
         "now": 39.57
       },
       "largest": "STACK Infrastructure NVA02"
+    },
+    "LA": {
+      "name": "Louisiana",
+      "sites": 2,
+      "mw": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 330.0,
+        "2028": 1838.0,
+        "final": 3116.0,
+        "now": 0.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 341587,
+        "2028": 3177383,
+        "final": 5581506,
+        "now": 0
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 9.28,
+        "2028": 51.59,
+        "final": 87.47,
+        "now": 0.0
+      },
+      "largest": "Meta Hyperion"
     },
     "MS": {
       "name": "Mississippi",
@@ -908,6 +908,61 @@
   },
   "sites": [
     {
+      "name": "Meta Hyperion",
+      "owner": "Meta",
+      "users": "Meta",
+      "city": "Holly Ridge",
+      "state": "LA",
+      "state_basis": "address",
+      "state_evidence": null,
+      "address": "Holly Ridge, LA 71269",
+      "mw": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 0.0,
+        "2028": 1508.0,
+        "final": 2786.0,
+        "now": 0.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 2835796,
+        "final": 5239919,
+        "now": 0
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 0.0,
+        "2028": 42.31,
+        "final": 78.19,
+        "now": 0.0
+      },
+      "observations": 6,
+      "series": [
+        [
+          "2028-12-31",
+          1508.0
+        ],
+        [
+          "2029-12-31",
+          2786.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2028-12-31",
+          42.31
+        ],
+        [
+          "2029-12-31",
+          78.19
+        ]
+      ]
+    },
+    {
       "name": "Microsoft Fairwater Wisconsin",
       "owner": "Microsoft",
       "users": "OpenAI, Microsoft",
@@ -1018,6 +1073,101 @@
       ]
     },
     {
+      "name": "Colossus 2",
+      "owner": "SpaceXAI",
+      "users": "Anthropic, Cursor, SpaceXAI, Reflection",
+      "city": "Memphis",
+      "state": "TN",
+      "state_basis": "address",
+      "state_evidence": null,
+      "address": "5420 Tulane Rd, Memphis, TN 38109",
+      "mw": {
+        "2025": 323.0,
+        "2026": 1680.0,
+        "2027": 2395.0,
+        "2028": 2395.0,
+        "final": 2395.0,
+        "now": 1680.0
+      },
+      "h100e": {
+        "2025": 277918,
+        "2026": 1475493,
+        "2027": 2122284,
+        "2028": 2122284,
+        "final": 2122284,
+        "now": 1475493
+      },
+      "capex_busd": {
+        "2025": 9.05,
+        "2026": 47.2,
+        "2027": 67.28,
+        "2028": 67.28,
+        "final": 67.28,
+        "now": 47.2
+      },
+      "observations": 12,
+      "series": [
+        [
+          "2025-10-19",
+          323.0
+        ],
+        [
+          "2026-04-06",
+          661.0
+        ],
+        [
+          "2026-06-15",
+          1276.0
+        ],
+        [
+          "2026-09-16",
+          1510.0
+        ],
+        [
+          "2026-10-28",
+          1680.0
+        ],
+        [
+          "2027-02-05",
+          2037.0
+        ],
+        [
+          "2027-03-05",
+          2395.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2025-10-19",
+          9.05
+        ],
+        [
+          "2026-04-06",
+          18.56
+        ],
+        [
+          "2026-06-15",
+          35.84
+        ],
+        [
+          "2026-09-16",
+          42.39
+        ],
+        [
+          "2026-10-28",
+          47.2
+        ],
+        [
+          "2027-02-05",
+          57.24
+        ],
+        [
+          "2027-03-05",
+          67.28
+        ]
+      ]
+    },
+    {
       "name": "Anthropic-Amazon New Carlisle",
       "owner": "Amazon",
       "users": "Anthropic",
@@ -1093,124 +1243,6 @@
         [
           "2028-03-17",
           72.92
-        ]
-      ]
-    },
-    {
-      "name": "Meta Hyperion",
-      "owner": "Meta",
-      "users": "Meta",
-      "city": "Holly Ridge",
-      "state": "LA",
-      "state_basis": "address",
-      "state_evidence": null,
-      "address": "Holly Ridge, LA 71269",
-      "mw": {
-        "2025": 0.0,
-        "2026": 0.0,
-        "2027": 0.0,
-        "2028": 2203.0,
-        "final": 2203.0,
-        "now": 0.0
-      },
-      "h100e": {
-        "2025": 0,
-        "2026": 0,
-        "2027": 0,
-        "2028": 4142944,
-        "final": 4142944,
-        "now": 0
-      },
-      "capex_busd": {
-        "2025": 0.0,
-        "2026": 0.0,
-        "2027": 0.0,
-        "2028": 61.82,
-        "final": 61.82,
-        "now": 0.0
-      },
-      "observations": 5,
-      "series": [
-        [
-          "2028-01-01",
-          2203.0
-        ]
-      ],
-      "capex_series": [
-        [
-          "2028-01-01",
-          61.82
-        ]
-      ]
-    },
-    {
-      "name": "Colossus 2",
-      "owner": "SpaceXAI",
-      "users": "Anthropic, Cursor, SpaceXAI",
-      "city": "Memphis",
-      "state": "TN",
-      "state_basis": "address",
-      "state_evidence": null,
-      "address": "5420 Tulane Rd, Memphis, TN 38109",
-      "mw": {
-        "2025": 323.0,
-        "2026": 1276.0,
-        "2027": 2065.0,
-        "2028": 2065.0,
-        "final": 2065.0,
-        "now": 1276.0
-      },
-      "h100e": {
-        "2025": 277918,
-        "2026": 1111673,
-        "2027": 1824154,
-        "2028": 1824154,
-        "final": 1824154,
-        "now": 1111673
-      },
-      "capex_busd": {
-        "2025": 9.05,
-        "2026": 35.84,
-        "2027": 58.0,
-        "2028": 58.0,
-        "final": 58.0,
-        "now": 35.84
-      },
-      "observations": 7,
-      "series": [
-        [
-          "2025-10-19",
-          323.0
-        ],
-        [
-          "2026-04-06",
-          661.0
-        ],
-        [
-          "2026-06-15",
-          1276.0
-        ],
-        [
-          "2027-02-25",
-          2065.0
-        ]
-      ],
-      "capex_series": [
-        [
-          "2025-10-19",
-          9.05
-        ],
-        [
-          "2026-04-06",
-          18.56
-        ],
-        [
-          "2026-06-15",
-          35.84
-        ],
-        [
-          "2027-02-25",
-          58.0
         ]
       ]
     },
@@ -1450,7 +1482,7 @@
         "2027": 1128.0,
         "2028": 1328.0,
         "final": 1328.0,
-        "now": 612.0
+        "now": 878.0
       },
       "h100e": {
         "2025": 86624,
@@ -1458,7 +1490,7 @@
         "2027": 988985,
         "2028": 1164337,
         "final": 1164337,
-        "now": 536343
+        "now": 770146
       },
       "capex_busd": {
         "2025": 2.88,
@@ -1466,7 +1498,7 @@
         "2027": 32.88,
         "2028": 38.72,
         "final": 38.72,
-        "now": 17.84
+        "now": 25.61
       },
       "observations": 13,
       "series": [
@@ -1789,7 +1821,7 @@
         "2027": 621.0,
         "2028": 1035.0,
         "final": 1035.0,
-        "now": 0.0
+        "now": 207.0
       },
       "h100e": {
         "2025": 0,
@@ -1797,7 +1829,7 @@
         "2027": 1399697,
         "2028": 2940879,
         "final": 2940879,
-        "now": 0
+        "now": 383022
       },
       "capex_busd": {
         "2025": 0.0,
@@ -1805,7 +1837,7 @@
         "2027": 19.62,
         "2028": 32.69,
         "final": 32.69,
-        "now": 0.0
+        "now": 6.55
       },
       "observations": 11,
       "series": [
@@ -2145,6 +2177,77 @@
         [
           "2029-01-01",
           20.0
+        ]
+      ]
+    },
+    {
+      "name": "Google Cedar Rapids",
+      "owner": "Google",
+      "users": "Google DeepMind",
+      "city": "Cedar Rapids",
+      "state": "IA",
+      "state_basis": "address",
+      "state_evidence": null,
+      "address": "5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404",
+      "mw": {
+        "2025": 0.0,
+        "2026": 175.0,
+        "2027": 524.0,
+        "2028": 524.0,
+        "final": 698.0,
+        "now": 0.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 323002,
+        "2027": 1370743,
+        "2028": 1370743,
+        "final": 2484032,
+        "now": 0
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 5.49,
+        "2027": 16.52,
+        "2028": 16.52,
+        "final": 22.05,
+        "now": 0.0
+      },
+      "observations": 10,
+      "series": [
+        [
+          "2026-12-31",
+          175.0
+        ],
+        [
+          "2027-08-28",
+          349.0
+        ],
+        [
+          "2027-12-26",
+          524.0
+        ],
+        [
+          "2029-03-23",
+          698.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2026-12-31",
+          5.49
+        ],
+        [
+          "2027-08-28",
+          11.02
+        ],
+        [
+          "2027-12-26",
+          16.52
+        ],
+        [
+          "2029-03-23",
+          22.05
         ]
       ]
     },
@@ -2800,7 +2903,7 @@
         "final": 11.52,
         "now": 0.0
       },
-      "observations": 5,
+      "observations": 4,
       "series": [
         [
           "2026-12-31",
@@ -3296,65 +3399,57 @@
       ]
     },
     {
-      "name": "Google Cedar Rapids",
-      "owner": "Google",
-      "users": "Google DeepMind",
-      "city": "Cedar Rapids",
-      "state": "IA",
+      "name": "Anthropic River Bend",
+      "owner": "AI XPV Platform",
+      "users": "Anthropic",
+      "city": "St. Francisville",
+      "state": "LA",
       "state_basis": "address",
       "state_evidence": null,
-      "address": "5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404",
+      "address": "PM7P+P3, St. Francisville, LA 70775",
       "mw": {
         "2025": 0.0,
-        "2026": 105.0,
-        "2027": 314.0,
-        "2028": 314.0,
-        "final": 314.0,
+        "2026": 0.0,
+        "2027": 330.0,
+        "2028": 330.0,
+        "final": 330.0,
         "now": 0.0
       },
       "h100e": {
         "2025": 0,
-        "2026": 193466,
-        "2027": 670136,
-        "2028": 670136,
-        "final": 670136,
+        "2026": 0,
+        "2027": 341587,
+        "2028": 341587,
+        "final": 341587,
         "now": 0
       },
       "capex_busd": {
         "2025": 0.0,
-        "2026": 3.3,
-        "2027": 9.89,
-        "2028": 9.89,
-        "final": 9.89,
+        "2026": 0.0,
+        "2027": 9.28,
+        "2028": 9.28,
+        "final": 9.28,
         "now": 0.0
       },
-      "observations": 7,
+      "observations": 5,
       "series": [
         [
-          "2026-12-31",
-          105.0
+          "2027-09-30",
+          83.0
         ],
         [
-          "2027-02-22",
-          209.0
-        ],
-        [
-          "2027-05-23",
-          314.0
+          "2027-12-31",
+          330.0
         ]
       ],
       "capex_series": [
         [
-          "2026-12-31",
-          3.3
+          "2027-09-30",
+          2.31
         ],
         [
-          "2027-02-22",
-          6.59
-        ],
-        [
-          "2027-05-23",
-          9.89
+          "2027-12-31",
+          9.28
         ]
       ]
     },
@@ -4090,6 +4185,53 @@
       ]
     },
     {
+      "name": "Anthropic Abernathy",
+      "owner": "AI XPV Platform",
+      "users": "Anthropic",
+      "city": "Abernathy",
+      "state": "TX",
+      "state_basis": "address",
+      "state_evidence": null,
+      "address": "1414 Farm to Market Rd 54, Abernathy, TX 79311",
+      "mw": {
+        "2025": 0.0,
+        "2026": 240.0,
+        "2027": 240.0,
+        "2028": 240.0,
+        "final": 240.0,
+        "now": 0.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 234462,
+        "2027": 234462,
+        "2028": 234462,
+        "final": 234462,
+        "now": 0
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 6.36,
+        "2027": 6.36,
+        "2028": 6.36,
+        "final": 6.36,
+        "now": 0.0
+      },
+      "observations": 4,
+      "series": [
+        [
+          "2026-12-31",
+          240.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2026-12-31",
+          6.36
+        ]
+      ]
+    },
+    {
       "name": "Google Mesa",
       "owner": "Google",
       "users": null,
@@ -4521,7 +4663,7 @@
         "2027": 185.0,
         "2028": 185.0,
         "final": 185.0,
-        "now": 93.0
+        "now": 185.0
       },
       "h100e": {
         "2025": 108135,
@@ -4529,7 +4671,7 @@
         "2027": 279434,
         "2028": 279434,
         "final": 279434,
-        "now": 108135
+        "now": 279434
       },
       "capex_busd": {
         "2025": 2.92,
@@ -4537,7 +4679,7 @@
         "2027": 5.83,
         "2028": 5.83,
         "final": 5.83,
-        "now": 2.92
+        "now": 5.83
       },
       "observations": 4,
       "series": [

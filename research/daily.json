@@ -2,10 +2,51 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "nvidia-guarantees-export-review-20261210",
+      "date": "2026-12-10",
+      "impact_score": 4,
+      "impact_reason": "The filing quantifies substantial contingent support behind AI infrastructure and identifies a potentially material export-compliance exposure at a central supplier. Neither establishes a realized loss or delivered new capacity.",
+      "title": "NVIDIA discloses $118 billion of maximum guarantee exposure and a Taiwan compliance review",
+      "summary": "NVIDIA’s December 9 filing reports $118 billion of maximum gross guarantee exposure at October 25, including a $105 billion cap supporting SB Energy’s planned Ohio buildout for an OpenAI affiliate. That project covers approximately 4.25 GW of IT load; guarantees become effective as leases commence after financing and commissioning conditions are met, with payments triggered by specified defaults. The figures describe conditional exposure, not cash paid or operating capacity. Separately, $32 billion of neocloud cloud-service commitments depend on financing and accepted deployment; most had not taken effect. These categories must not be treated as independent delivered-compute purchases. NVIDIA also says a review of Taiwan deliveries to one customer could lead to material penalties if export rules were violated; it does not disclose a final finding or fine.",
+      "sources": [
+        {
+          "title": "NVIDIA December 9 Form 10-Q: commitments, guarantees and export compliance",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "date": "2026-12-09"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis"
+    },
+    {
+      "id": "coreweave-equity-close-financing-20261210",
+      "date": "2026-12-10",
+      "impact_score": 3,
+      "impact_reason": "The completed offering adds substantial financing to an AI cloud provider. Separating net cash, conditional borrowing and expected customer prepayments avoids overstating available capital.",
+      "title": "CoreWeave closes $3 billion stock-and-warrant offering, receiving about $2.96 billion net",
+      "summary": "CoreWeave’s December 9 filing confirms the closing of its stock-and-warrant offering with approximately $2.9604 billion of net proceeds. The $3 billion gross transaction combines 7 million common shares and 43 million pre-funded warrants, each paired with a detachable warrant; the additional 50 million detachable warrants have a $95 exercise price. Potential exercise proceeds are not cash received at closing. In its December 7 financing update, CoreWeave separately described a priced $4.3 billion delayed-draw loan and more than $1.5 billion of expected incremental customer prepayment. Pricing and expected prepayments do not establish that those amounts have been received. The company says its plan covers expected parent-level capital for existing backlog through 2027; that remains a scoped management assessment, not a guarantee that every project is financed or delivered.",
+      "sources": [
+        {
+          "title": "CoreWeave December 9 Form 8-K confirming closing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "CoreWeave December 7 financing-strategy update",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+          "date": "2026-12-07"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "news",
+      "event_date": "2026-12-09",
+      "event_date_scope": "Offering closed December 9; financing plan announced December 7; editorial review December 10."
+    },
+    {
       "id": "nvidia-interim-ceo-transition-20261116",
       "date": "2026-11-16",
-      "title": "NVIDIA names Colette Kress interim CEO after Jensen Huang’s resignation",
-      "summary": "NVIDIA’s November 12 filing says the board accepted Jensen Huang’s resignation as president, CEO and director on November 11, effective immediately. CFO Colette Kress became interim CEO and keeps her finance role; Harvey Jones became board chair. The board is searching for a permanent CEO and says it expects operations, customer commitments and the product roadmap to continue without interruption. That is a continuity commitment, not evidence that future shipments or financing arrangements are guaranteed. The announcement keeps the November 17 earnings schedule. For AI infrastructure buyers, the immediate change is leadership and accountability at a central equipment supplier; the disclosed transition does not quantify a change in delivered compute capacity.",
+      "title": "NVIDIA leadership transition: Kress interim role followed by Huang’s reinstatement",
+      "summary": "The November 12 filing reviewed on November 16 records Jensen Huang’s resignation effective November 11 and Colette Kress’s appointment as interim CEO while retaining her CFO role. A subsequent November 23 filing says the board reinstated Huang as president, CEO and director effective November 22; Kress continues as executive vice president and CFO. This update preserves both stages and their dates. The initial continuity expectations and interim appointment should not be read as current evidence that a permanent CEO search remains open. Neither governance filing quantifies a change in delivered compute capacity or guarantees future financing performance.",
       "sources": [
         {
           "title": "NVIDIA November 12 Form 8-K, effective November 11",
@@ -16,15 +57,21 @@
           "title": "NVIDIA November 12 transition announcement",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
           "date": "2026-11-12"
+        },
+        {
+          "title": "NVIDIA November 23 Form 8-K: reinstatement effective November 22",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+          "date": "2026-11-23"
         }
       ],
       "status": "reviewed",
       "kind": "news",
       "impact_score": 4,
       "impact_reason": "Leadership changes at a major AI infrastructure supplier can affect execution and capital allocation. The filing confirms governance changes but does not establish a supply reduction.",
-      "confidence": "High for the filed appointments and dates; future execution and financing effects remain uncertain.",
-      "event_date": "2026-11-11",
-      "event_date_scope": "Board action effective November 11; filing and public announcement November 12. Catch-up editorial review November 16."
+      "confidence": "High for both filed board actions and effective dates; no inference about future execution.",
+      "event_date": "2026-11-22",
+      "event_date_scope": "Initial action November 11; subsequent reinstatement effective November 22 and filed November 23; update reviewed December 10.",
+      "updated_date": "2026-12-10"
     },
     {
       "id": "nebius-q3-delivery-target-financing-20261116",
@@ -131,22 +178,28 @@
     {
       "id": "anthropic-ipo-range-strategic-placement-20261111",
       "date": "2026-11-11",
-      "title": "Anthropic proposes $70–78 IPO plus conditional $26 billion strategic placement",
-      "summary": "Anthropic’s November 10 amended filing proposes 825 million publicly offered shares at $70–78, including about 23.65 million sold by existing holders. The company receives no proceeds from those secondary shares. Seven strategic partners separately agreed to a $26 billion non-voting share placement, conditional on the IPO closing and other requirements. Google’s $10 billion contribution draws on its earlier commitment; it is not another $10 billion of newly promised funding. At the assumed $74 midpoint, Anthropic estimates approximately $84.6 billion of combined net proceeds to the company, or $93.7 billion if the underwriters fully exercise their additional-share option. Those estimates include the placement and must not have $26 billion added again. The proposed capital would support general corporate purposes, including compute and infrastructure, rather than an exclusive hardware budget. These are proposed transactions, not completed fundraising or cash already available.",
+      "title": "Anthropic IPO: November proposal followed by November 20 closing",
+      "summary": "The November 10 proposal described in this November 11 review was superseded by final pricing and closing. Anthropic’s November 20 announcement confirms the full underwriters’ option was exercised: 1.127 billion Class A shares sold at $83, including 1,103,351,354 issuer shares and 23,648,646 selling-holder shares. The IPO generated approximately $93.5 billion gross, of which approximately $91.6 billion went to Anthropic before fees and expenses; it received none of the selling holders’ proceeds. A separate $26 billion strategic placement also closed. The approximately $119.5 billion combined gross total includes secondary sales and is not issuer net proceeds. The earlier $74-midpoint net-proceeds estimates are historical proposal figures. This closing supports the lab’s funding capacity but does not establish that proceeds have been spent on compute or that contracted infrastructure is operating.",
       "sources": [
         {
           "title": "Anthropic November 10 S-1/A amendment 2, cover and Use of Proceeds",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
           "date": "2026-11-10"
+        },
+        {
+          "title": "Anthropic November 20 IPO and concurrent placement closing",
+          "url": "https://www.anthropic.com/news/ipo-close",
+          "date": "2026-11-20"
         }
       ],
       "status": "reviewed",
       "kind": "news",
       "impact_score": 4,
-      "impact_reason": "The proposed financing could materially expand a frontier lab’s ability to fund compute. Completion, net proceeds, secondary sales and reused commitments determine how much new cash actually reaches it.",
-      "confidence": "High for filed terms and conditional agreements; final pricing, completion and proceeds remain uncertain.",
-      "event_date": "2026-11-10",
-      "event_date_scope": "November 10 preliminary filing; editorial review November 11. No completed IPO or trading debut is asserted."
+      "impact_reason": "The completed financing materially expands a frontier lab’s funding capacity, while issuer gross proceeds, secondary sales and transaction costs remain distinct.",
+      "confidence": "High for issuer-confirmed closing and gross allocations; no issuer net-proceeds or compute-spending amount is inferred from the announcement.",
+      "event_date": "2026-11-20",
+      "event_date_scope": "Closing announcement November 20, after the November 10 proposal; correction reviewed December 10. Original editorial date retained.",
+      "updated_date": "2026-12-10"
     },
     {
       "id": "coreweave-q3-delivery-cash-financing-20261111",

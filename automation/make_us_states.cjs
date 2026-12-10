@@ -24,7 +24,8 @@ const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? proces
 const modules = path.resolve(arg('--modules', '/tmp/usgeo/node_modules'));
 const req = createRequire(path.join(modules, 'noop.js'));
 const topojson = req('topojson-client'), simplify = req('topojson-simplify');
-const ROOT = path.resolve(__dirname, '..');
+const BASE = path.resolve(__dirname, '..');
+const ROOT = fs.existsSync(path.join(BASE, 'site', 'research')) ? path.join(BASE, 'site') : BASE;
 const W = 960, M = 6; // width and margin; the height is fitted to the projected outline (about 600)
 
 const ABBR = {'Alabama':'AL','Alaska':'AK','Arizona':'AZ','Arkansas':'AR','California':'CA','Colorado':'CO','Connecticut':'CT','Delaware':'DE',
@@ -53,6 +54,7 @@ const CITIES = {
   'Papillion, NE': [41.143374, -96.078088], 'Port Washington, WI': [43.384921, -87.884134], 'Pryor, OK': [36.299675, -95.311286, 'place Pryor Creek city'], 'Red Oak, TX': [32.509552, -96.78398],
   'Ridgeland, MS': [32.423676, -90.161773], 'Rosemount, MN': [44.745814, -93.068864], 'San Antonio, TX': [29.462809, -98.524635],
   'Sandston, VA': [37.513062, -77.313008], 'Springfield, NE': [41.107246, -96.148539], 'Sterling, VA': [39.004733, -77.405368],
+  'St. Francisville, LA': [30.784234, -91.376417], 'Abernathy, TX': [33.826811, -101.85205],
   'Temple, TX': [31.104936, -97.388512], 'The Dalles, OR': [45.598386, -121.152411], 'Trenton, SC': [33.740557, -81.840937],
   'Vineland, NJ': [39.465007, -74.997115], 'Warren, OH': [41.239564, -80.816015]};
 
