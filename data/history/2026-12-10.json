@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-10T06:59:58.808837+00:00",
+  "checked_at": "2026-12-10T20:16:57.995771+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-10T06:59:58.808837+00:00",
-      "last_success": "2026-12-10T06:59:58.808837+00:00",
+      "checked_at": "2026-12-10T20:16:57.995771+00:00",
+      "last_success": "2026-12-10T20:16:57.995771+00:00",
       "max_age_days": 1,
       "sha256": "463107edffea67a43eeb0beb4fe7242f4a0a01872f4a321d857d1fe6845077ba",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2026-12-10T06:59:58.808837+00:00",
-      "last_success": "2026-12-10T06:59:58.808837+00:00",
+      "checked_at": "2026-12-10T20:16:57.995771+00:00",
+      "last_success": "2026-12-10T20:16:57.995771+00:00",
       "max_age_days": 0,
-      "sha256": "2ada28f300d9afd4c7b08b42be6038c95f946e70dde536a7f49731c9b1f8c187",
+      "sha256": "f88203cbded84e250ed5c07d7696630518d029139f91b3e8186801c6f0e43930",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
     }
   },
@@ -193,28 +193,28 @@
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
       "date": "2026-12-10",
-      "usd": 6.95,
+      "usd": 6.97,
       "changes": {
         "7": {
           "first_date": "2026-12-03",
           "first": 6.66,
           "last_date": "2026-12-10",
-          "last": 6.95,
-          "percent": 4.354
+          "last": 6.97,
+          "percent": 4.655
         },
         "30": {
           "first_date": "2026-11-10",
           "first": 6.27,
           "last_date": "2026-12-10",
-          "last": 6.95,
-          "percent": 10.845
+          "last": 6.97,
+          "percent": 11.164
         },
         "90": {
           "first_date": "2026-09-11",
           "first": 5.63,
           "last_date": "2026-12-10",
-          "last": 6.95,
-          "percent": 23.446
+          "last": 6.97,
+          "percent": 23.801
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
