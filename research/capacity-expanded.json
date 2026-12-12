@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_utc": "2026-12-10T06:59:59+00:00",
+  "retrieved_utc": "2026-12-11T17:21:30+00:00",
   "method": "One run per model: across GB200 and GB300 NVL72, the AgentX run with the highest output tokens/s per physical GPU above 50 tokens/s/user (reciprocal P90 ITL). Fixed-rate whole-group extrapolation; no quality equivalence or uncached-prefill calibration.",
   "api_contract_url": "https://inferencex.semianalysis.com/api",
   "query_manifest": {
@@ -12,12 +12,12 @@
     "DeepSeek-V4.1-Flash": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash",
       "response_rows": 268,
-      "response_sha256": "3d64d59c6662174694dc64c90ca642d0014e977b17562410edb4917ec49174f4"
+      "response_sha256": "0d644000b6f18ae1a58db576559153cb4d37db1bdd649250b072421f2a00441a"
     },
     "GLM-5.2": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=GLM-5.2",
       "response_rows": 187,
-      "response_sha256": "fd720dbd70cc3a281c59cc3548a1da2db263e184a76dc09c3b2d17da0772ba73"
+      "response_sha256": "3febc275da614ff44c7d807c778aea79b3cfedf2b91382a3f82c4845d6b599b8"
     },
     "Kimi-K3": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Kimi-K3",
@@ -27,7 +27,7 @@
     "Qwen3.8-Flash-Next": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Qwen3.8-Flash-Next",
       "response_rows": 124,
-      "response_sha256": "925a5c3cc91a50a06970701126295badaf2b6a8e760428d91a4e3c44bb35cee8"
+      "response_sha256": "268270a6b460ac80be9679a3e56646cdffb1d81b7944a871c7cc537638488151"
     }
   },
   "unavailable": [
@@ -961,7 +961,7 @@
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Qwen3.8-Flash-Next",
       "mean_input_tokens": 88040.2941,
       "mean_output_tokens_actual": 927.59749,
-      "gpu_cache_hit_rate": null,
+      "gpu_cache_hit_rate": 0.9237639608996132,
       "external_cache_hit_rate": null,
       "offload_mode": "on",
       "kv_offloading": "dram",
@@ -1098,6 +1098,8 @@
           "total_requests_completed": 9796,
           "mean_full_response_intvty": 104.44611,
           "mean_output_tokens_actual": 927.59749,
+          "server_cpu_cache_hit_rate": 0.020438319636533867,
+          "server_gpu_cache_hit_rate": 0.9237639608996132,
           "avg_total_cpu_rail_power_w": 88.397,
           "p75_output_tokens_expected": 1259,
           "p90_output_tokens_expected": 3233.4,

@@ -3,9 +3,9 @@
   "source_url": "https://epoch.ai/data/data_centers/data_centers.zip",
   "dataset_url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI)",
-  "retrieved_utc": "2026-12-10T06:59:59+00:00",
-  "now_date": "2026-12-10",
-  "response_sha256": "8c6fa526c9b098ee2de6483e31e97adaf16067cfa175098d0b5d36fbd929be5d",
+  "retrieved_utc": "2026-12-11T17:21:30+00:00",
+  "now_date": "2026-12-11",
+  "response_sha256": "707955e8630ce090b55f8ec029afd65f572b2696a26d68201ae2878d60292b28",
   "years": [
     "2025",
     "2026",
@@ -24,7 +24,6 @@
     "Anthropic Barber Lake"
   ],
   "state_overrides": [
-    "Google Mesa",
     "Google Kansas City East",
     "AWS New Albany",
     "Google Storey County",
@@ -4237,9 +4236,9 @@
       "users": null,
       "city": "Mesa",
       "state": "AZ",
-      "state_basis": "source text",
-      "state_evidence": "Selected Sources: \"mesa-data-center-campus-in-arizona\"",
-      "address": null,
+      "state_basis": "address",
+      "state_evidence": null,
+      "address": "East Elliot Road & S Sossaman Rd, Arizona 85212",
       "mw": {
         "2025": 126.0,
         "2026": 237.0,

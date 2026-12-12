@@ -28,9 +28,10 @@ STATES = {'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'C
           'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas', 'UT': 'Utah',
           'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington', 'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming'}
 BY_NAME = {v.lower(): k for k, v in STATES.items()}
-# Addresses where the street and city share one comma field; the city was read by hand from the same Address string.
+# Reviewed city names where the address parser cannot separate the city from the street.
+# Google Mesa: the site Name supplies Mesa; its newer Address supplies Arizona but omits the city.
 CITY_FIX = {'Amazon Madison Mega Site': 'Canton', 'Amazon Ridgeland': 'Ridgeland', 'Google Papillion': 'Papillion',
-            'Google Cedar Rapids': 'Cedar Rapids'}
+            'Google Cedar Rapids': 'Cedar Rapids', 'Google Mesa': 'Mesa'}
 # Reviewed overrides for US sites whose Address names no state: name -> (state, basis, Epoch field, evidence text, city).
 # 'source text' = the site's own Epoch "Selected Sources" names the state; 'site name' = only the site name supports it
 # (the sources were checked and do not name a state, nor contradict it). City only where the site's Epoch text names it.
@@ -42,7 +43,6 @@ STATE_OVERRIDES = {
     'OpenAI Stargate Milam': ('TX', 'source text', 'Selected Sources', 'milam-county-texas', None),
     'AWS New Albany': ('OH', 'source text', 'Selected Sources', 'newalbanyohio.org', 'New Albany'),
     'Google Storey County': ('NV', 'source text', 'Selected Sources', 'storey-county-nevada', None),
-    'Google Mesa': ('AZ', 'source text', 'Selected Sources', 'mesa-data-center-campus-in-arizona', 'Mesa'),
     # Stream Phoenix: sources /locations/phoenix/ and the SDC-Goodyear case study name no state. City Goodyear: its address
     # "2950 S. Litchfield Road" is in Goodyear, AZ (reviewer check) and its Epoch sources name the Goodyear case study.
     'Stream Phoenix': ('AZ', 'site name', 'Name', 'Phoenix', 'Goodyear'),

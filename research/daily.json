@@ -2,6 +2,26 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "broadcom-q4-ai-semiconductor-revenue-20261212",
+      "date": "2026-12-12",
+      "title": "Broadcom reports $22.3 billion in quarterly AI semiconductor revenue",
+      "summary": "Broadcom’s December 9 results report $22.3 billion of AI semiconductor revenue in the quarter ended November 1, up 245% year over year. That is a subset of $26.534 billion in semiconductor-solutions revenue, within $35.442 billion of consolidated revenue; the three figures must not be added together. The company expects $26 billion of AI semiconductor revenue and approximately $38.7 billion of total revenue in its first fiscal quarter of 2027, ending January 31. Those figures are guidance, not completed sales. The results show substantial supplier revenue from AI infrastructure, but do not disclose a corresponding installed-accelerator count, customer utilization rate or market-wide rental price.",
+      "sources": [
+        {
+          "title": "Broadcom December 9 Q4 and FY2026 results, Exhibit 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "date": "2026-12-09"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "news",
+      "impact_score": 3,
+      "impact_reason": "The reported scale and growth are substantial for the AI semiconductor segment. Revenue recognizes a supplier’s sales, while customer deployment, utilization and the next quarter’s forecast remain separate questions.",
+      "confidence": "High for issuer-reported revenue scopes and the stated outlook; forward results remain uncertain.",
+      "event_date": "2026-11-01",
+      "event_date_scope": "Quarter ended November 1; results published December 9; catch-up editorial review and publication December 12."
+    },
+    {
       "id": "nvidia-guarantees-export-review-20261210",
       "date": "2026-12-10",
       "impact_score": 4,
