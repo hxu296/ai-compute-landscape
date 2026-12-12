@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_utc": "2026-12-11T17:21:30+00:00",
+  "retrieved_utc": "2026-12-12T19:31:20+00:00",
   "method": "One run per model: across GB200 and GB300 NVL72, the AgentX run with the highest output tokens/s per physical GPU above 50 tokens/s/user (reciprocal P90 ITL). Fixed-rate whole-group extrapolation; no quality equivalence or uncached-prefill calibration.",
   "api_contract_url": "https://inferencex.semianalysis.com/api",
   "query_manifest": {
@@ -11,13 +11,13 @@
     },
     "DeepSeek-V4.1-Flash": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash",
-      "response_rows": 268,
-      "response_sha256": "0d644000b6f18ae1a58db576559153cb4d37db1bdd649250b072421f2a00441a"
+      "response_rows": 270,
+      "response_sha256": "a0521632316fe1066ba7f3e15efe2509693865f80c9dfb801c5c896d3753d98f"
     },
     "GLM-5.2": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=GLM-5.2",
       "response_rows": 187,
-      "response_sha256": "3febc275da614ff44c7d807c778aea79b3cfedf2b91382a3f82c4845d6b599b8"
+      "response_sha256": "2b725555458295061d7f7440304607c6f35adf2db03aae2e8a19c4daf079a193"
     },
     "Kimi-K3": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Kimi-K3",
@@ -27,7 +27,7 @@
     "Qwen3.8-Flash-Next": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Qwen3.8-Flash-Next",
       "response_rows": 124,
-      "response_sha256": "268270a6b460ac80be9679a3e56646cdffb1d81b7944a871c7cc537638488151"
+      "response_sha256": "173d9b82527da7fa4812467c60a1cd34e2c72e78953c9e017b372ba8035f64cb"
     }
   },
   "unavailable": [

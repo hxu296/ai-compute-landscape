@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-12T06:32:17.613818+00:00",
+  "checked_at": "2026-12-12T19:31:19.465030+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-12T06:32:17.613818+00:00",
-      "last_success": "2026-12-12T06:32:17.613818+00:00",
+      "checked_at": "2026-12-12T19:31:19.465030+00:00",
+      "last_success": "2026-12-12T19:31:19.465030+00:00",
       "max_age_days": 1,
       "sha256": "1fc34f76578b1f8610b7fcdac9289ee5788aad00bfcc2c3fae51853970e36f7e",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2026-12-12T06:32:17.613818+00:00",
-      "last_success": "2026-12-12T06:32:17.613818+00:00",
+      "checked_at": "2026-12-12T19:31:19.465030+00:00",
+      "last_success": "2026-12-12T19:31:19.465030+00:00",
       "max_age_days": 0,
-      "sha256": "9417d57b4c04f75178c831e449eae1469c094496dfca0768b442c4de45d8ba74",
+      "sha256": "ce6bdc598eb937df09102c0408a6196341c86f0222955103ae428739e440fc4b",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
     }
   },
@@ -193,28 +193,28 @@
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
       "date": "2026-12-12",
-      "usd": 6.79,
+      "usd": 6.82,
       "changes": {
         "7": {
           "first_date": "2026-12-05",
           "first": 6.86,
           "last_date": "2026-12-12",
-          "last": 6.79,
-          "percent": -1.02
+          "last": 6.82,
+          "percent": -0.583
         },
         "30": {
           "first_date": "2026-11-12",
           "first": 6.26,
           "last_date": "2026-12-12",
-          "last": 6.79,
-          "percent": 8.466
+          "last": 6.82,
+          "percent": 8.946
         },
         "90": {
           "first_date": "2026-09-13",
           "first": 5.65,
           "last_date": "2026-12-12",
-          "last": 6.79,
-          "percent": 20.177
+          "last": 6.82,
+          "percent": 20.708
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -225,48 +225,51 @@
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
       "date": "2026-12-12",
-      "usd": 1.67,
+      "usd": 1.68,
       "changes": {
         "7": {
           "first_date": "2026-12-05",
           "first": 1.7,
           "last_date": "2026-12-12",
-          "last": 1.67,
-          "percent": -1.765
+          "last": 1.68,
+          "percent": -1.176
         },
         "30": {
           "first_date": "2026-11-12",
           "first": 1.66,
           "last_date": "2026-12-12",
-          "last": 1.67,
-          "percent": 0.602
+          "last": 1.68,
+          "percent": 1.205
         },
         "90": {
           "first_date": "2026-09-13",
           "first": 1.82,
           "last_date": "2026-12-12",
-          "last": 1.67,
-          "percent": -8.242
+          "last": 1.68,
+          "percent": -7.692
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
     }
   ],
   "headline": {
-    "id": "brief-2026-12-12",
+    "id": "broadcom-q4-ai-semiconductor-revenue-20261212",
     "date": "2026-12-12",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.56",
-    "summary": "The latest observation is dated 2026-12-12 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "Broadcom reports $22.3 billion in quarterly AI semiconductor revenue",
+    "summary": "Broadcom’s December 9 results report $22.3 billion of AI semiconductor revenue in the quarter ended November 1, up 245% year over year. That is a subset of $26.534 billion in semiconductor-solutions revenue, within $35.442 billion of consolidated revenue; the three figures must not be added together. The company expects $26 billion of AI semiconductor revenue and approximately $38.7 billion of total revenue in its first fiscal quarter of 2027, ending January 31. Those figures are guidance, not completed sales. The results show substantial supplier revenue from AI infrastructure, but do not disclose a corresponding installed-accelerator count, customer utilization rate or market-wide rental price.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
-        "date": "2026-12-12"
+        "title": "Broadcom December 9 Q4 and FY2026 results, Exhibit 99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "date": "2026-12-09"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "news",
+    "impact_score": 3,
+    "impact_reason": "The reported scale and growth are substantial for the AI semiconductor segment. Revenue recognizes a supplier’s sales, while customer deployment, utilization and the next quarter’s forecast remain separate questions.",
+    "confidence": "High for issuer-reported revenue scopes and the stated outlook; forward results remain uncertain.",
+    "event_date": "2026-11-01",
+    "event_date_scope": "Quarter ended November 1; results published December 9; catch-up editorial review and publication December 12."
   }
 }

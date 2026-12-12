@@ -3,9 +3,9 @@
   "source_url": "https://epoch.ai/data/data_centers/data_centers.zip",
   "dataset_url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI)",
-  "retrieved_utc": "2026-12-11T17:21:30+00:00",
-  "now_date": "2026-12-11",
-  "response_sha256": "707955e8630ce090b55f8ec029afd65f572b2696a26d68201ae2878d60292b28",
+  "retrieved_utc": "2026-12-12T19:31:20+00:00",
+  "now_date": "2026-12-12",
+  "response_sha256": "2b0ac0cb010a75639dd473ca93f64c6ad66ec11a570b25de20b526db24895473",
   "years": [
     "2025",
     "2026",
@@ -15,7 +15,7 @@
     "now"
   ],
   "series_start": "2021-01-01",
-  "series_end": "2030-01-01",
+  "series_end": "2030-03-30",
   "unit": "MW facility power (Epoch \"Power (MW)\"); H100 equivalents as published by Epoch; capex_busd in billions of 2025 USD (Epoch \"Total capital cost\")",
   "method": "Epoch AI frontier data-center tracker, US sites (Country = United States). Each value is the latest dated observation or Epoch projection on or before the date: year end for 2025-2028, the retrieval date for \"now\"; \"final\" is the last projected level (to 2030). A site before its first observation counts 0 MW; a blank cell is skipped, not read as zero. State is parsed from the Address field (2-letter code or full state name). Where the address names none, a reviewed override applies only if the site's own Epoch \"Selected Sources\" text names the state (state_basis \"source text\") or the site name does unambiguously (\"site name\"); the supporting text is kept in state_evidence. Sites with no supported state keep state null and are listed in \"unlocated\". Power is Epoch facility power (\"Power (MW)\" in data_center_timelines.csv); the \"Current power (MW)\" column of data_centers.csv is IT power and is not used. Each site also carries \"series\": its facility MW at every dated change (latest observation on or before a date gives the level); dates after the retrieval date are Epoch projections. \"capex_busd\" and \"capex_series\" are Epoch's estimated total capital cost (compute + construction, billions of 2025 USD, rounded to 0.01) by the same rule; they are Epoch model estimates, not company-reported spend. A blank cell is skipped, not read as zero. Covers tracked frontier campuses only, not every data center. Planned levels are Epoch projections and can slip.",
   "us_sites": 79,
@@ -62,35 +62,6 @@
         "now": 68.44
       },
       "largest": "OpenAI Stargate Shackelford"
-    },
-    "WI": {
-      "name": "Wisconsin",
-      "sites": 2,
-      "mw": {
-        "2025": 0.0,
-        "2026": 442.0,
-        "2027": 885.0,
-        "2028": 4015.0,
-        "final": 4015.0,
-        "now": 442.0
-      },
-      "h100e": {
-        "2025": 0,
-        "2026": 445680,
-        "2027": 889338,
-        "2028": 7155129,
-        "final": 7155129,
-        "now": 445680
-      },
-      "capex_busd": {
-        "2025": 0.0,
-        "2026": 13.98,
-        "2027": 27.92,
-        "2028": 119.9,
-        "final": 119.9,
-        "now": 13.98
-      },
-      "largest": "Microsoft Fairwater Wisconsin"
     },
     "OH": {
       "name": "Ohio",
@@ -236,6 +207,35 @@
         "now": 16.18
       },
       "largest": "QTS Cedar Rapids"
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "sites": 2,
+      "mw": {
+        "2025": 0.0,
+        "2026": 442.0,
+        "2027": 442.0,
+        "2028": 2185.0,
+        "final": 4116.0,
+        "now": 442.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 445680,
+        "2027": 445680,
+        "2028": 4007075,
+        "final": 9752401,
+        "now": 445680
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 13.98,
+        "2027": 13.98,
+        "2028": 62.09,
+        "final": 123.08,
+        "now": 13.98
+      },
+      "largest": "Microsoft Fairwater Wisconsin"
     },
     "VA": {
       "name": "Virginia",
@@ -907,6 +907,77 @@
   },
   "sites": [
     {
+      "name": "Microsoft Fairwater Wisconsin",
+      "owner": "Microsoft",
+      "users": "OpenAI, Microsoft",
+      "city": "Mount Pleasant",
+      "state": "WI",
+      "state_basis": "address",
+      "state_evidence": null,
+      "address": "4800 90th St, Mount Pleasant, WI 53403",
+      "mw": {
+        "2025": 0.0,
+        "2026": 442.0,
+        "2027": 442.0,
+        "2028": 885.0,
+        "final": 2816.0,
+        "now": 442.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 445680,
+        "2027": 445680,
+        "2028": 1379485,
+        "final": 7124811,
+        "now": 445680
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 13.98,
+        "2027": 13.98,
+        "2028": 27.92,
+        "final": 88.91,
+        "now": 13.98
+      },
+      "observations": 9,
+      "series": [
+        [
+          "2026-04-16",
+          442.0
+        ],
+        [
+          "2028-09-01",
+          885.0
+        ],
+        [
+          "2029-02-01",
+          1988.0
+        ],
+        [
+          "2030-03-30",
+          2816.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2026-04-16",
+          13.98
+        ],
+        [
+          "2028-09-01",
+          27.92
+        ],
+        [
+          "2029-02-01",
+          62.77
+        ],
+        [
+          "2030-03-30",
+          88.91
+        ]
+      ]
+    },
+    {
       "name": "Meta Hyperion",
       "owner": "Meta",
       "users": "Meta",
@@ -958,69 +1029,6 @@
         [
           "2029-12-31",
           78.19
-        ]
-      ]
-    },
-    {
-      "name": "Microsoft Fairwater Wisconsin",
-      "owner": "Microsoft",
-      "users": "OpenAI, Microsoft",
-      "city": "Mount Pleasant",
-      "state": "WI",
-      "state_basis": "address",
-      "state_evidence": null,
-      "address": "4800 90th St, Mount Pleasant, WI 53403",
-      "mw": {
-        "2025": 0.0,
-        "2026": 442.0,
-        "2027": 885.0,
-        "2028": 2715.0,
-        "final": 2715.0,
-        "now": 442.0
-      },
-      "h100e": {
-        "2025": 0,
-        "2026": 445680,
-        "2027": 889338,
-        "2028": 4527539,
-        "final": 4527539,
-        "now": 445680
-      },
-      "capex_busd": {
-        "2025": 0.0,
-        "2026": 13.98,
-        "2027": 27.92,
-        "2028": 85.73,
-        "final": 85.73,
-        "now": 13.98
-      },
-      "observations": 7,
-      "series": [
-        [
-          "2026-04-16",
-          442.0
-        ],
-        [
-          "2027-02-20",
-          885.0
-        ],
-        [
-          "2028-05-13",
-          2715.0
-        ]
-      ],
-      "capex_series": [
-        [
-          "2026-04-16",
-          13.98
-        ],
-        [
-          "2027-02-20",
-          27.92
-        ],
-        [
-          "2028-05-13",
-          85.73
         ]
       ]
     },
@@ -1649,7 +1657,7 @@
         "final": 38.11,
         "now": 0.0
       },
-      "observations": 7,
+      "observations": 8,
       "series": [
         [
           "2027-03-15",
