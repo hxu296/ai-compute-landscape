@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-12T19:31:19.465030+00:00",
+  "checked_at": "2026-12-12T19:32:18.747691+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-12T19:31:19.465030+00:00",
-      "last_success": "2026-12-12T19:31:19.465030+00:00",
+      "checked_at": "2026-12-12T19:32:18.747691+00:00",
+      "last_success": "2026-12-12T19:32:18.747691+00:00",
       "max_age_days": 1,
       "sha256": "1fc34f76578b1f8610b7fcdac9289ee5788aad00bfcc2c3fae51853970e36f7e",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2026-12-12T19:31:19.465030+00:00",
-      "last_success": "2026-12-12T19:31:19.465030+00:00",
+      "checked_at": "2026-12-12T19:32:18.747691+00:00",
+      "last_success": "2026-12-12T19:32:18.747691+00:00",
       "max_age_days": 0,
       "sha256": "ce6bdc598eb937df09102c0408a6196341c86f0222955103ae428739e440fc4b",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
