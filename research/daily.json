@@ -2,6 +2,32 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "ercot-batch-zero-audit-20261214",
+      "date": "2026-12-14",
+      "title": "ERCOT excludes 18 proposed large loads from its first grid-connection batch",
+      "summary": "ERCOT’s December 10 audit disqualifies 18 of 252 reviewed large loads, totaling a reported 11,237 MW, from its Batch Zero grid-connection process. They may seek a future batch; this is not a permanent cancellation count. Of the eligible projects, 136 loads totaling 107,296 MW remain in the studied category, requiring further assessment and allocation. These mixed large-load figures are not an AI-only power total or operating capacity. ERCOT plans to resume the study in January 2027 after discussing the reports on December 17, but gives no January day or revised completion date. The audit clarifies a major delivery gate: eligibility alone does not establish when proposed compute capacity can receive power.",
+      "sources": [
+        {
+          "title": "ERCOT Batch Zero eligibility verification and audit, Table 1 and conclusion",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "ERCOT December 10 report release and next steps",
+          "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+          "date": "2026-12-10"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "impact_score": 3,
+      "impact_reason": "A substantial regional grid-connection decision affects the timing of large electricity users. Audit eligibility, future study and actual energization are separate stages; the report does not quantify AI capacity lost.",
+      "confidence": "High for ERCOT’s reported counts and classifications; individual project outcomes and revised delivery dates remain unresolved.",
+      "event_date": "2026-12-10",
+      "event_date_scope": "Audit results as of December 10; editorial review completed December 14.",
+      "future_target": "ERCOT says the study will resume in January 2027; no precise restart day or revised completion date is supplied."
+    },
+    {
       "id": "broadcom-q4-ai-semiconductor-revenue-20261212",
       "date": "2026-12-12",
       "title": "Broadcom reports $22.3 billion in quarterly AI semiconductor revenue",
