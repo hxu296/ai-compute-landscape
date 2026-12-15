@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "retrieved_utc": "2026-12-14T04:23:17+00:00",
+  "retrieved_utc": "2026-12-15T10:47:49+00:00",
   "method": "One run per model: across GB200 and GB300 NVL72, the AgentX run with the highest output tokens/s per physical GPU above 50 tokens/s/user (reciprocal P90 ITL). Fixed-rate whole-group extrapolation; no quality equivalence or uncached-prefill calibration.",
   "api_contract_url": "https://inferencex.semianalysis.com/api",
   "query_manifest": {
     "DeepSeek-V4-Pro": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4-Pro",
       "response_rows": 935,
-      "response_sha256": "ce8a41a1c3618f0590e8f73776e693ed1f554b8ed70fb373054caacdd37444e9"
+      "response_sha256": "89e2c4af7bc9d6c1b8b4fc91d46d7c48bc5abeb25fe15382aec020f004c4bd14"
     },
     "DeepSeek-V4.1-Flash": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash",
-      "response_rows": 270,
-      "response_sha256": "a0521632316fe1066ba7f3e15efe2509693865f80c9dfb801c5c896d3753d98f"
+      "response_rows": 277,
+      "response_sha256": "4fb4e8a3eff4a154aeea3f617161d428b274eaeaead3f897e40cd500511345a0"
     },
     "GLM-5.2": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=GLM-5.2",
-      "response_rows": 187,
-      "response_sha256": "2b725555458295061d7f7440304607c6f35adf2db03aae2e8a19c4daf079a193"
+      "response_rows": 181,
+      "response_sha256": "01da74d35700fbfc7b908366c74f48d15f322290b8bacc6ed96bbbc4ff0bd56b"
     },
     "Kimi-K3": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Kimi-K3",
       "response_rows": 114,
-      "response_sha256": "db817a013a1c249326209c8f26fd38dc255924b2a3f48627bc971624a241fdbe"
+      "response_sha256": "63fb1124306d5006e42244336be20a44aa22de57c6c7353e4c2cb043a7b9ee44"
     },
     "Qwen3.8-Flash-Next": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Qwen3.8-Flash-Next",
-      "response_rows": 124,
-      "response_sha256": "173d9b82527da7fa4812467c60a1cd34e2c72e78953c9e017b372ba8035f64cb"
+      "response_rows": 142,
+      "response_sha256": "83cd08b0d3f5e6ee866dfa82c419b7d5a89bc17119a7d6873b9dcd954ed9256a"
     }
   },
   "unavailable": [
@@ -201,6 +201,7 @@
         "workers": null,
         "power_invalid_reasons": null,
         "power_audit": null,
+        "active_token_weight_source": null,
         "date": "2026-10-14",
         "workflow_run_id": "2640",
         "run_started_at": "2026-10-14 18:26:38+00",
@@ -564,6 +565,7 @@
           "observed_gpu_count": 32,
           "exporter_image_sha256": "b726092000b9dbbec030d6326c514bc33d049f08ef4db04ea2fe2eac95ae3ebf"
         },
+        "active_token_weight_source": null,
         "date": "2026-12-01",
         "workflow_run_id": "3051",
         "run_started_at": "2026-12-01 02:12:00+00",
@@ -734,6 +736,7 @@
         "workers": null,
         "power_invalid_reasons": null,
         "power_audit": null,
+        "active_token_weight_source": null,
         "date": "2026-10-20",
         "workflow_run_id": "2690",
         "run_started_at": "2026-10-20 08:20:56+00",
@@ -928,6 +931,7 @@
           "window_end_unix": 1792988961.190611,
           "window_start_unix": 1792985321.18734
         },
+        "active_token_weight_source": null,
         "date": "2026-10-27",
         "workflow_run_id": "2840",
         "run_started_at": "2026-10-27 21:08:00+00",
@@ -1147,6 +1151,7 @@
           "observed_gpu_count": 1,
           "exporter_image_sha256": "b726092000b9dbbec030d6326c514bc33d049f08ef4db04ea2fe2eac95ae3ebf"
         },
+        "active_token_weight_source": null,
         "date": "2026-11-10",
         "workflow_run_id": "2953",
         "run_started_at": "2026-11-10 03:50:51+00",
