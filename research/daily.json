@@ -2,6 +2,36 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "oracle-q2-cash-flow-rpo-20261217",
+      "date": "2026-12-17",
+      "title": "Oracle’s AI cloud growth comes with a $24.4 billion quarterly free-cash-flow deficit",
+      "summary": "Oracle’s December 14 results report $10.037 billion of infrastructure-cloud revenue for the quarter ended November 30. Company operating cash flow of $6.407 billion minus $30.825 billion of capex produced a $24.418 billion non-GAAP free-cash-flow deficit. Company-wide remaining performance obligations fell from $664 billion at August 31 to $638 billion at November 30. The December 15 filing partly attributes the RPO reduction to the November advanced-computing rule, amount not disclosed; the entire $26 billion decline cannot be assigned to cancellations. It also reports $13.3 billion of refundable prepayments, comprising $6.5 billion current and $6.8 billion noncurrent liabilities. Those balances are not unrestricted funding. Oracle completed another $20 billion combined gross equity-and-note raise during Q2, separate from Q1’s $20 billion equity sale; the new notes carry 7.00–8.65% coupons. Strong revenue and new financing coexist with substantial cash spending and customer-refund obligations. Management’s funding-sufficiency assessment excludes refinancing existing debt and remains forward-looking.",
+      "sources": [
+        {
+          "title": "Oracle Q2 FY2027 results and cash-flow reconciliations",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Oracle November30 Form10-Q, Note1, Note4 and liquidity discussion",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Oracle Q1 FY2027 results and ATM equity funding",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+          "date": "2026-09-10"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "impact_score": 4,
+      "impact_reason": "Tens of billions in quarterly capital spending and financing at a major AI cloud supplier materially affect infrastructure funding and delivery. Revenue, backlog, cash receipts and refundable liabilities measure different exposures.",
+      "confidence": "High for issuer-reported results and filing disclosures; future funding and delivery outcomes remain uncertain.",
+      "event_date": "2026-11-30",
+      "event_date_scope": "Quarter ended November 30; releaseDecember 14, filingDecember 15, editorial publicationDecember 17."
+    },
+    {
       "id": "ercot-batch-zero-audit-20261214",
       "date": "2026-12-14",
       "title": "ERCOT excludes 18 proposed large loads from its first grid-connection batch",
