@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-19T17:36:34.952522+00:00",
+  "checked_at": "2026-12-19T23:38:05.456671+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-19T17:36:34.952522+00:00",
-      "last_success": "2026-12-19T17:36:34.952522+00:00",
+      "checked_at": "2026-12-19T23:38:05.456671+00:00",
+      "last_success": "2026-12-19T23:38:05.456671+00:00",
       "max_age_days": 1,
       "sha256": "962d789869bed90afb4d9b0e9b76c24261757f0ad764e5e356bb8f6c5075cc04",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2026-12-19T17:36:34.952522+00:00",
-      "last_success": "2026-12-19T17:36:34.952522+00:00",
+      "checked_at": "2026-12-19T23:38:05.456671+00:00",
+      "last_success": "2026-12-19T23:38:05.456671+00:00",
       "max_age_days": 0,
       "sha256": "5d67edda782021a69c8e60d1a3368d2c14d2fbb17ee74e3678b35cd67ff2789d",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
@@ -253,20 +253,28 @@
     }
   ],
   "headline": {
-    "id": "brief-2026-12-19",
+    "id": "micron-hbm-2027-results-20261219",
     "date": "2026-12-19",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.59",
-    "summary": "The latest observation is dated 2026-12-19 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "Micron says its 2027 HBM is sold out as quarterly revenue reaches $63.6 billion",
+    "summary": "Micron’s December 17 results report $63.613 billion in company revenue for the quarter ended December 3. Cloud Memory contributed $20.909 billion and Core Data Center $20.892 billion; those segments sit within the company total and must not be added to it. In prepared remarks, management says Micron’s calendar 2027 high-bandwidth memory supply is sold out, with pricing and volumes finalized. That is a supplier booking statement, not evidence that all memory has shipped or that customer accelerators are installed. The company guides next-quarter revenue to $68 billion plus or minus $1.5 billion. The results and bookings underline memory’s role in AI infrastructure supply, while guidance and future delivery remain uncertain.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
-        "date": "2026-12-19"
+        "title": "Micron FQ1 FY2027 results",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Micron FQ1 prepared remarks, data-center and HBM discussion",
+        "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+        "date": "2026-12-17"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "news",
+    "impact_score": 4,
+    "impact_reason": "A major memory supplier reports substantial data-center revenue and committed HBM supply for the coming calendar year. Those bookings matter to accelerator supply planning without establishing delivered customer capacity.",
+    "confidence": "High for issuer-reported results and stated bookings; no independent verification of future deliveries.",
+    "event_date": "2026-12-03",
+    "event_date_scope": "Reported quarter ended December 3; results and remarks published December 17; editorial publication December 19."
   }
 }
