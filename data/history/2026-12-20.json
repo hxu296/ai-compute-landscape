@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-20T17:44:16.469498+00:00",
+  "checked_at": "2026-12-20T19:25:50.167072+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-20T17:44:16.469498+00:00",
-      "last_success": "2026-12-20T17:44:16.469498+00:00",
+      "checked_at": "2026-12-20T19:25:50.167072+00:00",
+      "last_success": "2026-12-20T19:25:50.167072+00:00",
       "max_age_days": 2,
       "sha256": "b0883145b16b552ce939049b67a2033c161bf2be5c327282e1a3931dda15e166",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2026-12-20T17:44:16.469498+00:00",
-      "last_success": "2026-12-20T17:44:16.469498+00:00",
+      "checked_at": "2026-12-20T19:25:50.167072+00:00",
+      "last_success": "2026-12-20T19:25:50.167072+00:00",
       "max_age_days": 0,
       "sha256": "957f8b5589228ddd097af542c1d8aa05accdc85e3afa6f3734244e290a9d692a",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
@@ -253,20 +253,31 @@
     }
   ],
   "headline": {
-    "id": "brief-2026-12-20",
+    "id": "iren-ercot-study-schedule-20261220",
     "date": "2026-12-20",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.60",
-    "summary": "The latest observation is dated 2026-12-20 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "IREN confirms 3.2 GW as Base Load while ERCOT sets out its 2027 study timetable",
+    "summary": "IREN’s December 18 release says utility partners confirmed 3.2 GW in ERCOT’s Batch Zero Base Load: Sweetwater 1 at 1.4 GW and Sweetwater 2, Childress and newly disclosed Roscoe at 600 MW each. Another 150 MW at Childress remains outside the batch over an apparent administrative matter; 3.35 GW is a possible revised total, not the confirmed classification. These grid-access figures do not establish 3.2 GW of operating AI capacity. ERCOT’s December 17 presentation allows Base Load energization to resume only after planning conditions and the checklist are satisfied. For Studied Load, it outlines April–October 2027 studies and an October 8 report, assuming contested cases resolve by March 31; unresolved cases may delay the schedule. The final transmission plan is scheduled for March 6, 2028. Separately, IREN’s December 17 Mackenzie announcement reports an actual B300 managed-services customer handover in Canada, without a GPU count or MW. The contrast matters: a customer deployment and a grid-process classification are different delivery milestones.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
-        "date": "2026-12-20"
+        "title": "IREN Texas Batch Zero confirmation",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424290/0/en/iren-confirms-3-2gw-of-texas-projects-included-in-ercot-batch-zero-base-load.html",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "ERCOT study schedule, pages7–9",
+        "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "IREN Mackenzie managed-services handover",
+        "url": "https://www.globenewswire.com/news-release/2026/12/17/3423402/0/en/index.html",
+        "date": "2026-12-17"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "analysis",
+    "impact_score": 3,
+    "impact_reason": "Named multi-gigawatt projects gain grid-process clarity while a regional study timetable extends into 2027–28. The classification and conditional schedule affect delivery planning without proving completed AI capacity.",
+    "confidence": "High for the issuer disclosures and ERCOT’s published timetable; individual energization dates and disputed classifications remain uncertain."
   }
 }
