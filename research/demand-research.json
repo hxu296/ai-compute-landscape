@@ -1192,8 +1192,8 @@
         "cost_note": "Principal-weighted effective rate from the 10-Q Note 10 per-facility effective rates (A; filed rounded to whole %): 375,425 ÷ 47,505 = 7.90% (D). It matches the CEO's 'weighted average cost of debt ... 7.9%' (call, B). Excluding the three converts ($10,788M at 2–3%): 9.52%. Effective rates: DDTL 1.0 15%, 2.0 11%, 2.1 9%, 3.0 9%, 4.0 7%, 5.0 9%, 5.5 11%; senior notes 10% (EUR 9%); converts 2031/2032 2%, 2033 3%; revolver 7%; OEM 10% recourse / 9% non-recourse; Magnetar 12%. No pro forma adds (no post-9/30 debt filed). Drawing the $4.96B of undrawn DDTL at the facility rates leaves 7.90% unchanged. No coupon blend: the DDTL stated rates are SOFR + 2.25–5.50% with no filed all-in coupon.",
         "interest_note": "excluding $56M of non-cash interest on customer prepayments (23.1% with it)",
         "score_notes": {
-          "funding": "Dec 9 8-K: an equity offering closed with ≈$2.96B net, counted now, so ≈$20–22B is not yet arranged. A $4.3B delayed-draw facility is priced but not closed; it counts once a closing 8-K is filed, which still leaves ≈$15.7–17.7B, above the $15B line. More than $1.5B of customer prepayments is only expected, so it is not counted",
-          "backlog_cover": "if the $4.3B facility is drawn, cover falls to ≈2.56×, near the 2.5× line; more debt without new backlog would make it 3. Recheck at the Q4 10-K"
+          "funding": "Dec 9 8-K: an equity offering closed with ≈$2.96B net, counted now, so ≈$20–22B is not yet arranged. A $4.347B delayed-draw facility closed Dec 11 (8-K Dec 14; draws to Sep 30 2027, SOFR + 3.00%) and is counted, which leaves ≈$15.7–17.7B, still above the $15B line but near it: the low end is only ≈$0.7B over. More than $1.5B of customer prepayments is only expected, so it is not counted; if it arrives as cash, the low end falls below $15B. Recheck then or at the Q4 10-K, whichever comes first",
+          "backlog_cover": "as the $4.35B facility is drawn, cover falls to ≈2.56×, near the 2.5× line; more debt without new backlog would make it 3. Recheck at the Q4 10-K"
         }
       },
       {
