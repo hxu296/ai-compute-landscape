@@ -152,9 +152,9 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-21T21:39:22.743205+00:00",
-        "last_success": "2026-12-21T21:39:22.743205+00:00",
-        "max_age_days": 0,
+        "checked_at": "2026-12-22T03:37:55.980561+00:00",
+        "last_success": "2026-12-22T03:37:55.980561+00:00",
+        "max_age_days": 1,
         "sha256": "f70c6690333f9e6e9a93686f328f05896e06fa238db6396fb9c29e6fbbf22285",
         "url": "https://data-api.compute-index.com/public/indices"
       }
@@ -166,29 +166,29 @@
           "sku": "H100",
           "terms": "Spot-contract composite",
           "source_url": "https://gpu-index.semianalysis.com/",
-          "date": "2026-12-21",
-          "usd": 3.65,
+          "date": "2026-12-22",
+          "usd": 3.62,
           "changes": {
             "7": {
-              "first_date": "2026-12-14",
-              "first": 3.56,
-              "last_date": "2026-12-21",
-              "last": 3.65,
-              "percent": 2.528
+              "first_date": "2026-12-15",
+              "first": 3.59,
+              "last_date": "2026-12-22",
+              "last": 3.62,
+              "percent": 0.836
             },
             "30": {
-              "first_date": "2026-11-21",
-              "first": 3.47,
-              "last_date": "2026-12-21",
-              "last": 3.65,
-              "percent": 5.187
+              "first_date": "2026-11-22",
+              "first": 3.5,
+              "last_date": "2026-12-22",
+              "last": 3.62,
+              "percent": 3.429
             },
             "90": {
-              "first_date": "2026-09-22",
+              "first_date": "2026-09-23",
               "first": 3.29,
-              "last_date": "2026-12-21",
-              "last": 3.65,
-              "percent": 10.942
+              "last_date": "2026-12-22",
+              "last": 3.62,
+              "percent": 10.03
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -198,27 +198,27 @@
           "sku": "B200",
           "terms": "Spot-contract composite",
           "source_url": "https://gpu-index.semianalysis.com/",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "usd": 6.86,
           "changes": {
             "7": {
-              "first_date": "2026-12-14",
-              "first": 6.64,
-              "last_date": "2026-12-21",
+              "first_date": "2026-12-15",
+              "first": 6.63,
+              "last_date": "2026-12-22",
               "last": 6.86,
-              "percent": 3.313
+              "percent": 3.469
             },
             "30": {
-              "first_date": "2026-11-21",
-              "first": 6.22,
-              "last_date": "2026-12-21",
+              "first_date": "2026-11-22",
+              "first": 6.21,
+              "last_date": "2026-12-22",
               "last": 6.86,
-              "percent": 10.289
+              "percent": 10.467
             },
             "90": {
-              "first_date": "2026-09-22",
+              "first_date": "2026-09-23",
               "first": 5.76,
-              "last_date": "2026-12-21",
+              "last_date": "2026-12-22",
               "last": 6.86,
               "percent": 19.097
             }
@@ -230,29 +230,29 @@
           "sku": "A100",
           "terms": "Spot-contract composite",
           "source_url": "https://gpu-index.semianalysis.com/",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "usd": 1.71,
           "changes": {
             "7": {
-              "first_date": "2026-12-14",
+              "first_date": "2026-12-15",
               "first": 1.7,
-              "last_date": "2026-12-21",
+              "last_date": "2026-12-22",
               "last": 1.71,
               "percent": 0.588
             },
             "30": {
-              "first_date": "2026-11-21",
+              "first_date": "2026-11-22",
               "first": 1.64,
-              "last_date": "2026-12-21",
+              "last_date": "2026-12-22",
               "last": 1.71,
               "percent": 4.268
             },
             "90": {
-              "first_date": "2026-09-22",
-              "first": 1.86,
-              "last_date": "2026-12-21",
+              "first_date": "2026-09-23",
+              "first": 1.85,
+              "last_date": "2026-12-22",
               "last": 1.71,
-              "percent": -8.065
+              "percent": -7.568
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -272,10 +272,10 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-21T21:39:22.743205+00:00",
-        "last_success": "2026-12-21T21:39:22.743205+00:00",
+        "checked_at": "2026-12-22T03:37:55.980561+00:00",
+        "last_success": "2026-12-22T03:37:55.980561+00:00",
         "max_age_days": 0,
-        "sha256": "5a75119641082e171bf655c442a7b3766bf1a1840b7495ad1b349f4e1aa7227e",
+        "sha256": "67fc51e6c7cc0345d11dff3dec3137b88572fae2ac949486843cd5b95d153566",
         "url": "https://gpu-index.semianalysis.com/api/public-data"
       }
     }
@@ -283,6 +283,23 @@
   "daily": {
     "schema_version": 2,
     "items": [
+      {
+        "id": "brief-2026-12-22",
+        "date": "2026-12-22",
+        "impact_score": 1,
+        "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
+        "title": "Daily market brief: SemiAnalysis H100 at $3.62",
+        "summary": "The latest observation is dated 2026-12-22 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+        "sources": [
+          {
+            "title": "SemiAnalysis H100",
+            "url": "https://gpu-index.semianalysis.com/",
+            "date": "2026-12-22"
+          }
+        ],
+        "status": "automated",
+        "kind": "market_brief"
+      },
       {
         "id": "brief-2026-12-21",
         "date": "2026-12-21",
@@ -1745,7 +1762,7 @@
       }
     ]
   },
-  "checked_at": "2026-12-21T21:39:22.743205+00:00",
+  "checked_at": "2026-12-22T03:37:55.980561+00:00",
   "market_checks": [
     {
       "name": "Compute Desk H100",
@@ -1888,29 +1905,29 @@
       "sku": "H100",
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
-      "date": "2026-12-21",
-      "usd": 3.65,
+      "date": "2026-12-22",
+      "usd": 3.62,
       "changes": {
         "7": {
-          "first_date": "2026-12-14",
-          "first": 3.56,
-          "last_date": "2026-12-21",
-          "last": 3.65,
-          "percent": 2.528
+          "first_date": "2026-12-15",
+          "first": 3.59,
+          "last_date": "2026-12-22",
+          "last": 3.62,
+          "percent": 0.836
         },
         "30": {
-          "first_date": "2026-11-21",
-          "first": 3.47,
-          "last_date": "2026-12-21",
-          "last": 3.65,
-          "percent": 5.187
+          "first_date": "2026-11-22",
+          "first": 3.5,
+          "last_date": "2026-12-22",
+          "last": 3.62,
+          "percent": 3.429
         },
         "90": {
-          "first_date": "2026-09-22",
+          "first_date": "2026-09-23",
           "first": 3.29,
-          "last_date": "2026-12-21",
-          "last": 3.65,
-          "percent": 10.942
+          "last_date": "2026-12-22",
+          "last": 3.62,
+          "percent": 10.03
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -1920,27 +1937,27 @@
       "sku": "B200",
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "usd": 6.86,
       "changes": {
         "7": {
-          "first_date": "2026-12-14",
-          "first": 6.64,
-          "last_date": "2026-12-21",
+          "first_date": "2026-12-15",
+          "first": 6.63,
+          "last_date": "2026-12-22",
           "last": 6.86,
-          "percent": 3.313
+          "percent": 3.469
         },
         "30": {
-          "first_date": "2026-11-21",
-          "first": 6.22,
-          "last_date": "2026-12-21",
+          "first_date": "2026-11-22",
+          "first": 6.21,
+          "last_date": "2026-12-22",
           "last": 6.86,
-          "percent": 10.289
+          "percent": 10.467
         },
         "90": {
-          "first_date": "2026-09-22",
+          "first_date": "2026-09-23",
           "first": 5.76,
-          "last_date": "2026-12-21",
+          "last_date": "2026-12-22",
           "last": 6.86,
           "percent": 19.097
         }
@@ -1952,29 +1969,29 @@
       "sku": "A100",
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "usd": 1.71,
       "changes": {
         "7": {
-          "first_date": "2026-12-14",
+          "first_date": "2026-12-15",
           "first": 1.7,
-          "last_date": "2026-12-21",
+          "last_date": "2026-12-22",
           "last": 1.71,
           "percent": 0.588
         },
         "30": {
-          "first_date": "2026-11-21",
+          "first_date": "2026-11-22",
           "first": 1.64,
-          "last_date": "2026-12-21",
+          "last_date": "2026-12-22",
           "last": 1.71,
           "percent": 4.268
         },
         "90": {
-          "first_date": "2026-09-22",
-          "first": 1.86,
-          "last_date": "2026-12-21",
+          "first_date": "2026-09-23",
+          "first": 1.85,
+          "last_date": "2026-12-22",
           "last": 1.71,
-          "percent": -8.065
+          "percent": -7.568
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
