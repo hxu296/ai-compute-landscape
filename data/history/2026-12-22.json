@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-22T03:37:55.980561+00:00",
+  "checked_at": "2026-12-22T19:54:15.848290+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:37:55.980561+00:00",
-      "last_success": "2026-12-22T03:37:55.980561+00:00",
+      "checked_at": "2026-12-22T19:54:15.848290+00:00",
+      "last_success": "2026-12-22T19:54:15.848290+00:00",
       "max_age_days": 1,
       "sha256": "f70c6690333f9e6e9a93686f328f05896e06fa238db6396fb9c29e6fbbf22285",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:37:55.980561+00:00",
-      "last_success": "2026-12-22T03:37:55.980561+00:00",
+      "checked_at": "2026-12-22T19:54:15.848290+00:00",
+      "last_success": "2026-12-22T19:54:15.848290+00:00",
       "max_age_days": 0,
-      "sha256": "67fc51e6c7cc0345d11dff3dec3137b88572fae2ac949486843cd5b95d153566",
+      "sha256": "f22370cb45f8cbf93f7571380ae1909a0c377cc3de0fc5b40de039502235f878",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
     }
   },
@@ -161,28 +161,28 @@
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
       "date": "2026-12-22",
-      "usd": 3.62,
+      "usd": 3.63,
       "changes": {
         "7": {
           "first_date": "2026-12-15",
           "first": 3.59,
           "last_date": "2026-12-22",
-          "last": 3.62,
-          "percent": 0.836
+          "last": 3.63,
+          "percent": 1.114
         },
         "30": {
           "first_date": "2026-11-22",
           "first": 3.5,
           "last_date": "2026-12-22",
-          "last": 3.62,
-          "percent": 3.429
+          "last": 3.63,
+          "percent": 3.714
         },
         "90": {
           "first_date": "2026-09-23",
           "first": 3.29,
           "last_date": "2026-12-22",
-          "last": 3.62,
-          "percent": 10.03
+          "last": 3.63,
+          "percent": 10.334
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -193,28 +193,28 @@
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
       "date": "2026-12-22",
-      "usd": 6.86,
+      "usd": 6.9,
       "changes": {
         "7": {
           "first_date": "2026-12-15",
           "first": 6.63,
           "last_date": "2026-12-22",
-          "last": 6.86,
-          "percent": 3.469
+          "last": 6.9,
+          "percent": 4.072
         },
         "30": {
           "first_date": "2026-11-22",
           "first": 6.21,
           "last_date": "2026-12-22",
-          "last": 6.86,
-          "percent": 10.467
+          "last": 6.9,
+          "percent": 11.111
         },
         "90": {
           "first_date": "2026-09-23",
           "first": 5.76,
           "last_date": "2026-12-22",
-          "last": 6.86,
-          "percent": 19.097
+          "last": 6.9,
+          "percent": 19.792
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -253,20 +253,33 @@
     }
   ],
   "headline": {
-    "id": "brief-2026-12-22",
+    "id": "amazon-vistra-beaver-valley-power-20261222",
     "date": "2026-12-22",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.62",
-    "summary": "The latest observation is dated 2026-12-22 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "Amazon signs 20-year agreement for 1,872 MW from Beaver Valley’s existing nuclear plant",
+    "summary": "Vistra’s December 21 disclosure says Amazon has signed a 20-year agreement covering 1,872 MW of energy, capacity and related attributes from the existing Beaver Valley nuclear plant in Pennsylvania. Supply begins January 1, 2027 and ramps fully by January 1, 2029. This is a long-term purchase from operating generation, not 1,872 MW of newly built AWS data-center capacity. Separately, Amazon is funding feasibility and development work with Vistra and X-energy for a potential 12-unit, 960 MW small modular reactor project at the site. That project is advancing toward a final investment decision; a purchase agreement for its eventual output depends on a feasibility determination. Both existing and proposed generation would feed the shared PJM grid. The arrangements support long-duration power planning for a major cloud operator, but the proposed reactors are not commissioned capacity. The reviewed disclosures give no contract price, development-funding amount or operating date for the new plant.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
-        "date": "2026-12-22"
+        "title": "Vistra December 21 Form 8-K: existing supply and development agreements",
+        "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Vistra December 21 release: proposed reactors and shared-grid output",
+        "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_ex99-1.htm",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Amazon December 21 nuclear-power update",
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+        "date": "2026-12-21"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "analysis",
+    "impact_score": 3,
+    "impact_reason": "A major cloud operator commits to nearly 1.9 GW of existing nuclear supply for two decades and supports a separate prospective expansion. The regional power commitment is substantial, while new generation remains conditional.",
+    "confidence": "High for issuer-disclosed agreement terms; development feasibility, final investment and future output remain uncertain.",
+    "event_date": "2026-12-21",
+    "event_date_scope": "Agreements disclosed December 21; editorial review published December22. Existing-supply start and full ramp are future contractual milestones, not data-center commissioning dates."
   }
 }
