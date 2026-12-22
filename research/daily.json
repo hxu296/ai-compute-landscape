@@ -2,6 +2,36 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "amazon-vistra-beaver-valley-power-20261222",
+      "date": "2026-12-22",
+      "title": "Amazon signs 20-year agreement for 1,872 MW from Beaver Valley’s existing nuclear plant",
+      "summary": "Vistra’s December 21 disclosure says Amazon has signed a 20-year agreement covering 1,872 MW of energy, capacity and related attributes from the existing Beaver Valley nuclear plant in Pennsylvania. Supply begins January 1, 2027 and ramps fully by January 1, 2029. This is a long-term purchase from operating generation, not 1,872 MW of newly built AWS data-center capacity. Separately, Amazon is funding feasibility and development work with Vistra and X-energy for a potential 12-unit, 960 MW small modular reactor project at the site. That project is advancing toward a final investment decision; a purchase agreement for its eventual output depends on a feasibility determination. Both existing and proposed generation would feed the shared PJM grid. The arrangements support long-duration power planning for a major cloud operator, but the proposed reactors are not commissioned capacity. The reviewed disclosures give no contract price, development-funding amount or operating date for the new plant.",
+      "sources": [
+        {
+          "title": "Vistra December 21 Form 8-K: existing supply and development agreements",
+          "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Vistra December 21 release: proposed reactors and shared-grid output",
+          "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_ex99-1.htm",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Amazon December 21 nuclear-power update",
+          "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+          "date": "2026-12-21"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "impact_score": 3,
+      "impact_reason": "A major cloud operator commits to nearly 1.9 GW of existing nuclear supply for two decades and supports a separate prospective expansion. The regional power commitment is substantial, while new generation remains conditional.",
+      "confidence": "High for issuer-disclosed agreement terms; development feasibility, final investment and future output remain uncertain.",
+      "event_date": "2026-12-21",
+      "event_date_scope": "Agreements disclosed December 21; editorial review published December22. Existing-supply start and full ramp are future contractual milestones, not data-center commissioning dates."
+    },
+    {
       "id": "iren-ercot-study-schedule-20261220",
       "date": "2026-12-20",
       "title": "IREN confirms 3.2 GW as Base Load while ERCOT sets out its 2027 study timetable",
