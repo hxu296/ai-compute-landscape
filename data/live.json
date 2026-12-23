@@ -152,8 +152,8 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-23T01:44:54.949326+00:00",
-        "last_success": "2026-12-23T01:44:54.949326+00:00",
+        "checked_at": "2026-12-23T19:35:05.523234+00:00",
+        "last_success": "2026-12-23T19:35:05.523234+00:00",
         "max_age_days": 1,
         "sha256": "12267ac613d94f1710a1fcecce72c668be44aeed6cf84596b18766aec8d72666",
         "url": "https://data-api.compute-index.com/public/indices"
@@ -199,28 +199,28 @@
           "terms": "Spot-contract composite",
           "source_url": "https://gpu-index.semianalysis.com/",
           "date": "2026-12-23",
-          "usd": 6.9,
+          "usd": 6.91,
           "changes": {
             "7": {
               "first_date": "2026-12-16",
               "first": 6.61,
               "last_date": "2026-12-23",
-              "last": 6.9,
-              "percent": 4.387
+              "last": 6.91,
+              "percent": 4.539
             },
             "30": {
               "first_date": "2026-11-23",
               "first": 6.24,
               "last_date": "2026-12-23",
-              "last": 6.9,
-              "percent": 10.577
+              "last": 6.91,
+              "percent": 10.737
             },
             "90": {
               "first_date": "2026-09-24",
               "first": 5.8,
               "last_date": "2026-12-23",
-              "last": 6.9,
-              "percent": 18.966
+              "last": 6.91,
+              "percent": 19.138
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -272,10 +272,10 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-23T01:44:54.949326+00:00",
-        "last_success": "2026-12-23T01:44:54.949326+00:00",
+        "checked_at": "2026-12-23T19:35:05.523234+00:00",
+        "last_success": "2026-12-23T19:35:05.523234+00:00",
         "max_age_days": 0,
-        "sha256": "1fa7d358a4b2085deae7a711f4b397968a0d59b893d37ee4cc8e907b9658be9a",
+        "sha256": "72dd2ce2dc746785429e7a143555efd707b01e9e7e32ebd02e67a1731a991002",
         "url": "https://gpu-index.semianalysis.com/api/public-data"
       }
     }
@@ -1810,7 +1810,7 @@
       }
     ]
   },
-  "checked_at": "2026-12-23T01:44:54.949326+00:00",
+  "checked_at": "2026-12-23T19:35:05.523234+00:00",
   "market_checks": [
     {
       "name": "Compute Desk H100",
@@ -1986,28 +1986,28 @@
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
       "date": "2026-12-23",
-      "usd": 6.9,
+      "usd": 6.91,
       "changes": {
         "7": {
           "first_date": "2026-12-16",
           "first": 6.61,
           "last_date": "2026-12-23",
-          "last": 6.9,
-          "percent": 4.387
+          "last": 6.91,
+          "percent": 4.539
         },
         "30": {
           "first_date": "2026-11-23",
           "first": 6.24,
           "last_date": "2026-12-23",
-          "last": 6.9,
-          "percent": 10.577
+          "last": 6.91,
+          "percent": 10.737
         },
         "90": {
           "first_date": "2026-09-24",
           "first": 5.8,
           "last_date": "2026-12-23",
-          "last": 6.9,
-          "percent": 18.966
+          "last": 6.91,
+          "percent": 19.138
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
