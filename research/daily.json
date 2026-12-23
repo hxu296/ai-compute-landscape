@@ -2,6 +2,41 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "us-chip-export-package-passage-20261223",
+      "date": "2026-12-23",
+      "title": "Congress clears a broader AI chip export-control package",
+      "summary": "The House passed S.6088, the Export Controls Modernization Act of 2026, by 331–0 on December 21 after unanimous Senate passage on December 20. Official committee announcements describe a package covering advanced-chip export licensing, remote access, chip-security measures and semiconductor-equipment controls. The Senate text would require advance congressional notification for certain export licenses and direct rules covering remote cloud access by covered users. The official bill-status record retrieved for this review was updated December 22 and records passage without an enacted-law entry. This review therefore reports congressional passage, rather than a confirmed new law already in force. Several provisions depend on enactment and later assessments or rulemaking. The development matters to cross-border accelerator supply and cloud access, but it does not establish a quantified reduction in operating GPUs, a rental-price change or cancellation of a particular customer contract.",
+      "sources": [
+        {
+          "title": "House Foreign Affairs Committee passage announcement",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Senate Banking Committee confirmation of congressional passage",
+          "url": "https://www.banking.senate.gov/newsroom/majority/chairman-scott-applauds-passage-of-crucial-export-controls-to-safeguard-americas-ai-advantage/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Official bill-status record, updated December 22",
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "S.6088 Senate-passed text, sections 2–4",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm",
+          "date": "2026-12-20"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "impact_score": 4,
+      "impact_reason": "Congressional passage advances a broad package affecting advanced-chip exports, remote compute access and manufacturing equipment. Its potential industry reach is major, while enactment and implementation remain separate milestones.",
+      "confidence": "High for recorded congressional passage and the reviewed bill text; the retrieved official status record does not establish enactment or completed implementation.",
+      "event_date": "2026-12-21",
+      "event_date_scope": "House passage December 21 completed congressional passage after the Senate’s December 20 action; editorial publication December 23. No enactment date is inferred."
+    },
+    {
       "id": "amazon-vistra-beaver-valley-power-20261222",
       "date": "2026-12-22",
       "title": "Amazon signs 20-year agreement for 1,872 MW from Beaver Valley’s existing nuclear plant",
