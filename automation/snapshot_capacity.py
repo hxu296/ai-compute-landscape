@@ -53,6 +53,8 @@ TOPOLOGY = {
     '449823': 'one TP1 engine = 1 GPU; API worker and power audit independently confirm one physical GPU',
     # Verified 2026-12-20: https://github.com/SemiAnalysisAI/InferenceX/actions/runs/50381209779/job/155968486525
     '450039': '8P (TP2/EP2/DPA) x 1D (TP16/EP16/DPA) = 32 GPUs; worker records and power audit independently confirm 32',
+    # Verified 2026-12-24: https://github.com/SemiAnalysisAI/InferenceX/actions/runs/51041441486/job/157894614453
+    '450390': '8P (TP2/EP2/DPA) x 1D (TP16/EP16/DPA) = 32 GPUs; worker records and power audit independently confirm 32',
     '447126': 'one TP1 engine = 1 GPU',
 }
 
