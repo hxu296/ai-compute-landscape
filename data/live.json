@@ -8,29 +8,29 @@
           "sku": "H100",
           "terms": "US one-year rental index; General Index (GX)",
           "source_url": "https://www.computedesk.com/indexes/h100",
-          "date": "2026-12-23",
-          "usd": 3.03,
+          "date": "2026-12-24",
+          "usd": 3.04,
           "changes": {
             "7": {
-              "first_date": "2026-12-16",
-              "first": 3.01,
-              "last_date": "2026-12-23",
-              "last": 3.03,
-              "percent": 0.664
+              "first_date": "2026-12-17",
+              "first": 3.02,
+              "last_date": "2026-12-24",
+              "last": 3.04,
+              "percent": 0.662
             },
             "30": {
-              "first_date": "2026-11-23",
+              "first_date": "2026-11-24",
               "first": 2.93,
-              "last_date": "2026-12-23",
-              "last": 3.03,
-              "percent": 3.413
+              "last_date": "2026-12-24",
+              "last": 3.04,
+              "percent": 3.754
             },
             "90": {
-              "first_date": "2026-09-24",
-              "first": 2.71,
-              "last_date": "2026-12-23",
-              "last": 3.03,
-              "percent": 11.808
+              "first_date": "2026-09-25",
+              "first": 2.72,
+              "last_date": "2026-12-24",
+              "last": 3.04,
+              "percent": 11.765
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -42,29 +42,29 @@
           "sku": "H200",
           "terms": "US one-year rental index; General Index (GX)",
           "source_url": "https://www.computedesk.com/indexes/h200",
-          "date": "2026-12-23",
-          "usd": 3.66,
+          "date": "2026-12-24",
+          "usd": 3.57,
           "changes": {
             "7": {
-              "first_date": "2026-12-16",
-              "first": 3.72,
-              "last_date": "2026-12-23",
-              "last": 3.66,
-              "percent": -1.613
+              "first_date": "2026-12-17",
+              "first": 3.69,
+              "last_date": "2026-12-24",
+              "last": 3.57,
+              "percent": -3.252
             },
             "30": {
-              "first_date": "2026-11-23",
-              "first": 3.54,
-              "last_date": "2026-12-23",
-              "last": 3.66,
-              "percent": 3.39
+              "first_date": "2026-11-24",
+              "first": 3.57,
+              "last_date": "2026-12-24",
+              "last": 3.57,
+              "percent": 0.0
             },
             "90": {
-              "first_date": "2026-09-24",
-              "first": 3.44,
-              "last_date": "2026-12-23",
-              "last": 3.66,
-              "percent": 6.395
+              "first_date": "2026-09-25",
+              "first": 3.41,
+              "last_date": "2026-12-24",
+              "last": 3.57,
+              "percent": 4.692
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -76,29 +76,29 @@
           "sku": "B200",
           "terms": "US one-year rental index; General Index (GX)",
           "source_url": "https://www.computedesk.com/indexes/b200",
-          "date": "2026-12-23",
-          "usd": 6.87,
+          "date": "2026-12-24",
+          "usd": 6.89,
           "changes": {
             "7": {
-              "first_date": "2026-12-16",
-              "first": 6.53,
-              "last_date": "2026-12-23",
-              "last": 6.87,
-              "percent": 5.207
+              "first_date": "2026-12-17",
+              "first": 6.62,
+              "last_date": "2026-12-24",
+              "last": 6.89,
+              "percent": 4.079
             },
             "30": {
-              "first_date": "2026-11-23",
-              "first": 6.26,
-              "last_date": "2026-12-23",
-              "last": 6.87,
-              "percent": 9.744
+              "first_date": "2026-11-24",
+              "first": 6.27,
+              "last_date": "2026-12-24",
+              "last": 6.89,
+              "percent": 9.888
             },
             "90": {
-              "first_date": "2026-09-24",
-              "first": 5.11,
-              "last_date": "2026-12-23",
-              "last": 6.87,
-              "percent": 34.442
+              "first_date": "2026-09-25",
+              "first": 5.15,
+              "last_date": "2026-12-24",
+              "last": 6.89,
+              "percent": 33.786
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -110,29 +110,29 @@
           "sku": "B300",
           "terms": "US one-year rental index; General Index (GX)",
           "source_url": "https://www.computedesk.com/indexes/b300",
-          "date": "2026-12-23",
-          "usd": 8.32,
+          "date": "2026-12-24",
+          "usd": 8.27,
           "changes": {
             "7": {
-              "first_date": "2026-12-16",
-              "first": 8.07,
-              "last_date": "2026-12-23",
-              "last": 8.32,
-              "percent": 3.098
+              "first_date": "2026-12-17",
+              "first": 8.0,
+              "last_date": "2026-12-24",
+              "last": 8.27,
+              "percent": 3.375
             },
             "30": {
-              "first_date": "2026-11-23",
-              "first": 7.17,
-              "last_date": "2026-12-23",
-              "last": 8.32,
-              "percent": 16.039
+              "first_date": "2026-11-24",
+              "first": 7.18,
+              "last_date": "2026-12-24",
+              "last": 8.27,
+              "percent": 15.181
             },
             "90": {
-              "first_date": "2026-09-24",
-              "first": 6.24,
-              "last_date": "2026-12-23",
-              "last": 8.32,
-              "percent": 33.333
+              "first_date": "2026-09-25",
+              "first": 6.41,
+              "last_date": "2026-12-24",
+              "last": 8.27,
+              "percent": 29.017
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -144,18 +144,18 @@
         {
           "name": "Compute Desk DESKH100",
           "sku": "H100",
-          "usd": 3.03,
-          "date": "2026-12-23",
+          "usd": 3.04,
+          "date": "2026-12-24",
           "terms": "US one-year rental index; General Index (GX); excludes hyperscalers",
           "source_url": "https://www.computedesk.com/indexes/h100"
         }
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-24T19:30:17.372775+00:00",
-        "last_success": "2026-12-24T19:30:17.372775+00:00",
+        "checked_at": "2026-12-25T19:18:17.082890+00:00",
+        "last_success": "2026-12-25T19:18:17.082890+00:00",
         "max_age_days": 1,
-        "sha256": "c49986314ce663d1ae06456cceeac92f61047498844fa540451686f1beca106a",
+        "sha256": "7edb25404c712171565dc043f238a64203fde78cc81dbc7ae5c6b38b4a612887",
         "url": "https://data-api.compute-index.com/public/indices"
       }
     },
@@ -166,29 +166,29 @@
           "sku": "H100",
           "terms": "Spot-contract composite",
           "source_url": "https://gpu-index.semianalysis.com/",
-          "date": "2026-12-24",
-          "usd": 3.66,
+          "date": "2026-12-25",
+          "usd": 3.67,
           "changes": {
             "7": {
-              "first_date": "2026-12-17",
-              "first": 3.59,
-              "last_date": "2026-12-24",
-              "last": 3.66,
-              "percent": 1.95
+              "first_date": "2026-12-18",
+              "first": 3.58,
+              "last_date": "2026-12-25",
+              "last": 3.67,
+              "percent": 2.514
             },
             "30": {
-              "first_date": "2026-11-24",
-              "first": 3.52,
-              "last_date": "2026-12-24",
-              "last": 3.66,
-              "percent": 3.977
+              "first_date": "2026-11-25",
+              "first": 3.5,
+              "last_date": "2026-12-25",
+              "last": 3.67,
+              "percent": 4.857
             },
             "90": {
-              "first_date": "2026-09-25",
-              "first": 3.27,
-              "last_date": "2026-12-24",
-              "last": 3.66,
-              "percent": 11.927
+              "first_date": "2026-09-26",
+              "first": 3.28,
+              "last_date": "2026-12-25",
+              "last": 3.67,
+              "percent": 11.89
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -198,29 +198,29 @@
           "sku": "B200",
           "terms": "Spot-contract composite",
           "source_url": "https://gpu-index.semianalysis.com/",
-          "date": "2026-12-24",
-          "usd": 6.96,
+          "date": "2026-12-25",
+          "usd": 6.98,
           "changes": {
             "7": {
-              "first_date": "2026-12-17",
-              "first": 6.66,
-              "last_date": "2026-12-24",
-              "last": 6.96,
-              "percent": 4.505
+              "first_date": "2026-12-18",
+              "first": 6.72,
+              "last_date": "2026-12-25",
+              "last": 6.98,
+              "percent": 3.869
             },
             "30": {
-              "first_date": "2026-11-24",
-              "first": 6.25,
-              "last_date": "2026-12-24",
-              "last": 6.96,
-              "percent": 11.36
+              "first_date": "2026-11-25",
+              "first": 6.27,
+              "last_date": "2026-12-25",
+              "last": 6.98,
+              "percent": 11.324
             },
             "90": {
-              "first_date": "2026-09-25",
+              "first_date": "2026-09-26",
               "first": 5.79,
-              "last_date": "2026-12-24",
-              "last": 6.96,
-              "percent": 20.207
+              "last_date": "2026-12-25",
+              "last": 6.98,
+              "percent": 20.553
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -230,29 +230,29 @@
           "sku": "A100",
           "terms": "Spot-contract composite",
           "source_url": "https://gpu-index.semianalysis.com/",
-          "date": "2026-12-24",
-          "usd": 1.68,
+          "date": "2026-12-25",
+          "usd": 1.67,
           "changes": {
             "7": {
-              "first_date": "2026-12-17",
-              "first": 1.69,
-              "last_date": "2026-12-24",
-              "last": 1.68,
-              "percent": -0.592
+              "first_date": "2026-12-18",
+              "first": 1.7,
+              "last_date": "2026-12-25",
+              "last": 1.67,
+              "percent": -1.765
             },
             "30": {
-              "first_date": "2026-11-24",
+              "first_date": "2026-11-25",
               "first": 1.65,
-              "last_date": "2026-12-24",
-              "last": 1.68,
-              "percent": 1.818
+              "last_date": "2026-12-25",
+              "last": 1.67,
+              "percent": 1.212
             },
             "90": {
-              "first_date": "2026-09-25",
+              "first_date": "2026-09-26",
               "first": 1.8,
-              "last_date": "2026-12-24",
-              "last": 1.68,
-              "percent": -6.667
+              "last_date": "2026-12-25",
+              "last": 1.67,
+              "percent": -7.222
             }
           },
           "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -272,10 +272,10 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-24T19:30:17.372775+00:00",
-        "last_success": "2026-12-24T19:30:17.372775+00:00",
+        "checked_at": "2026-12-25T19:18:17.082890+00:00",
+        "last_success": "2026-12-25T19:18:17.082890+00:00",
         "max_age_days": 0,
-        "sha256": "de267aadfc99018ba2fe8b959cb3570112b4cb0d0dd6213a0f0285cce9632ff7",
+        "sha256": "45f1b6d3f715ca75985923bcc544a0395f1900a5c29e4f71b7ededf48567155f",
         "url": "https://gpu-index.semianalysis.com/api/public-data"
       }
     }
@@ -283,6 +283,23 @@
   "daily": {
     "schema_version": 2,
     "items": [
+      {
+        "id": "brief-2026-12-25",
+        "date": "2026-12-25",
+        "impact_score": 1,
+        "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
+        "title": "Daily market brief: SemiAnalysis H100 at $3.67",
+        "summary": "The latest observation is dated 2026-12-25 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+        "sources": [
+          {
+            "title": "SemiAnalysis H100",
+            "url": "https://gpu-index.semianalysis.com/",
+            "date": "2026-12-25"
+          }
+        ],
+        "status": "automated",
+        "kind": "market_brief"
+      },
       {
         "id": "coreweave-ellisville-phased-investment-20261224",
         "date": "2026-12-24",
@@ -1855,36 +1872,36 @@
       }
     ]
   },
-  "checked_at": "2026-12-24T19:30:17.372775+00:00",
+  "checked_at": "2026-12-25T19:18:17.082890+00:00",
   "market_checks": [
     {
       "name": "Compute Desk H100",
       "sku": "H100",
       "terms": "US one-year rental index; General Index (GX)",
       "source_url": "https://www.computedesk.com/indexes/h100",
-      "date": "2026-12-23",
-      "usd": 3.03,
+      "date": "2026-12-24",
+      "usd": 3.04,
       "changes": {
         "7": {
-          "first_date": "2026-12-16",
-          "first": 3.01,
-          "last_date": "2026-12-23",
-          "last": 3.03,
-          "percent": 0.664
+          "first_date": "2026-12-17",
+          "first": 3.02,
+          "last_date": "2026-12-24",
+          "last": 3.04,
+          "percent": 0.662
         },
         "30": {
-          "first_date": "2026-11-23",
+          "first_date": "2026-11-24",
           "first": 2.93,
-          "last_date": "2026-12-23",
-          "last": 3.03,
-          "percent": 3.413
+          "last_date": "2026-12-24",
+          "last": 3.04,
+          "percent": 3.754
         },
         "90": {
-          "first_date": "2026-09-24",
-          "first": 2.71,
-          "last_date": "2026-12-23",
-          "last": 3.03,
-          "percent": 11.808
+          "first_date": "2026-09-25",
+          "first": 2.72,
+          "last_date": "2026-12-24",
+          "last": 3.04,
+          "percent": 11.765
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -1896,29 +1913,29 @@
       "sku": "H200",
       "terms": "US one-year rental index; General Index (GX)",
       "source_url": "https://www.computedesk.com/indexes/h200",
-      "date": "2026-12-23",
-      "usd": 3.66,
+      "date": "2026-12-24",
+      "usd": 3.57,
       "changes": {
         "7": {
-          "first_date": "2026-12-16",
-          "first": 3.72,
-          "last_date": "2026-12-23",
-          "last": 3.66,
-          "percent": -1.613
+          "first_date": "2026-12-17",
+          "first": 3.69,
+          "last_date": "2026-12-24",
+          "last": 3.57,
+          "percent": -3.252
         },
         "30": {
-          "first_date": "2026-11-23",
-          "first": 3.54,
-          "last_date": "2026-12-23",
-          "last": 3.66,
-          "percent": 3.39
+          "first_date": "2026-11-24",
+          "first": 3.57,
+          "last_date": "2026-12-24",
+          "last": 3.57,
+          "percent": 0.0
         },
         "90": {
-          "first_date": "2026-09-24",
-          "first": 3.44,
-          "last_date": "2026-12-23",
-          "last": 3.66,
-          "percent": 6.395
+          "first_date": "2026-09-25",
+          "first": 3.41,
+          "last_date": "2026-12-24",
+          "last": 3.57,
+          "percent": 4.692
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -1930,29 +1947,29 @@
       "sku": "B200",
       "terms": "US one-year rental index; General Index (GX)",
       "source_url": "https://www.computedesk.com/indexes/b200",
-      "date": "2026-12-23",
-      "usd": 6.87,
+      "date": "2026-12-24",
+      "usd": 6.89,
       "changes": {
         "7": {
-          "first_date": "2026-12-16",
-          "first": 6.53,
-          "last_date": "2026-12-23",
-          "last": 6.87,
-          "percent": 5.207
+          "first_date": "2026-12-17",
+          "first": 6.62,
+          "last_date": "2026-12-24",
+          "last": 6.89,
+          "percent": 4.079
         },
         "30": {
-          "first_date": "2026-11-23",
-          "first": 6.26,
-          "last_date": "2026-12-23",
-          "last": 6.87,
-          "percent": 9.744
+          "first_date": "2026-11-24",
+          "first": 6.27,
+          "last_date": "2026-12-24",
+          "last": 6.89,
+          "percent": 9.888
         },
         "90": {
-          "first_date": "2026-09-24",
-          "first": 5.11,
-          "last_date": "2026-12-23",
-          "last": 6.87,
-          "percent": 34.442
+          "first_date": "2026-09-25",
+          "first": 5.15,
+          "last_date": "2026-12-24",
+          "last": 6.89,
+          "percent": 33.786
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -1964,29 +1981,29 @@
       "sku": "B300",
       "terms": "US one-year rental index; General Index (GX)",
       "source_url": "https://www.computedesk.com/indexes/b300",
-      "date": "2026-12-23",
-      "usd": 8.32,
+      "date": "2026-12-24",
+      "usd": 8.27,
       "changes": {
         "7": {
-          "first_date": "2026-12-16",
-          "first": 8.07,
-          "last_date": "2026-12-23",
-          "last": 8.32,
-          "percent": 3.098
+          "first_date": "2026-12-17",
+          "first": 8.0,
+          "last_date": "2026-12-24",
+          "last": 8.27,
+          "percent": 3.375
         },
         "30": {
-          "first_date": "2026-11-23",
-          "first": 7.17,
-          "last_date": "2026-12-23",
-          "last": 8.32,
-          "percent": 16.039
+          "first_date": "2026-11-24",
+          "first": 7.18,
+          "last_date": "2026-12-24",
+          "last": 8.27,
+          "percent": 15.181
         },
         "90": {
-          "first_date": "2026-09-24",
-          "first": 6.24,
-          "last_date": "2026-12-23",
-          "last": 8.32,
-          "percent": 33.333
+          "first_date": "2026-09-25",
+          "first": 6.41,
+          "last_date": "2026-12-24",
+          "last": 8.27,
+          "percent": 29.017
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable.",
@@ -1998,29 +2015,29 @@
       "sku": "H100",
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
-      "date": "2026-12-24",
-      "usd": 3.66,
+      "date": "2026-12-25",
+      "usd": 3.67,
       "changes": {
         "7": {
-          "first_date": "2026-12-17",
-          "first": 3.59,
-          "last_date": "2026-12-24",
-          "last": 3.66,
-          "percent": 1.95
+          "first_date": "2026-12-18",
+          "first": 3.58,
+          "last_date": "2026-12-25",
+          "last": 3.67,
+          "percent": 2.514
         },
         "30": {
-          "first_date": "2026-11-24",
-          "first": 3.52,
-          "last_date": "2026-12-24",
-          "last": 3.66,
-          "percent": 3.977
+          "first_date": "2026-11-25",
+          "first": 3.5,
+          "last_date": "2026-12-25",
+          "last": 3.67,
+          "percent": 4.857
         },
         "90": {
-          "first_date": "2026-09-25",
-          "first": 3.27,
-          "last_date": "2026-12-24",
-          "last": 3.66,
-          "percent": 11.927
+          "first_date": "2026-09-26",
+          "first": 3.28,
+          "last_date": "2026-12-25",
+          "last": 3.67,
+          "percent": 11.89
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -2030,29 +2047,29 @@
       "sku": "B200",
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
-      "date": "2026-12-24",
-      "usd": 6.96,
+      "date": "2026-12-25",
+      "usd": 6.98,
       "changes": {
         "7": {
-          "first_date": "2026-12-17",
-          "first": 6.66,
-          "last_date": "2026-12-24",
-          "last": 6.96,
-          "percent": 4.505
+          "first_date": "2026-12-18",
+          "first": 6.72,
+          "last_date": "2026-12-25",
+          "last": 6.98,
+          "percent": 3.869
         },
         "30": {
-          "first_date": "2026-11-24",
-          "first": 6.25,
-          "last_date": "2026-12-24",
-          "last": 6.96,
-          "percent": 11.36
+          "first_date": "2026-11-25",
+          "first": 6.27,
+          "last_date": "2026-12-25",
+          "last": 6.98,
+          "percent": 11.324
         },
         "90": {
-          "first_date": "2026-09-25",
+          "first_date": "2026-09-26",
           "first": 5.79,
-          "last_date": "2026-12-24",
-          "last": 6.96,
-          "percent": 20.207
+          "last_date": "2026-12-25",
+          "last": 6.98,
+          "percent": 20.553
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -2062,29 +2079,29 @@
       "sku": "A100",
       "terms": "Spot-contract composite",
       "source_url": "https://gpu-index.semianalysis.com/",
-      "date": "2026-12-24",
-      "usd": 1.68,
+      "date": "2026-12-25",
+      "usd": 1.67,
       "changes": {
         "7": {
-          "first_date": "2026-12-17",
-          "first": 1.69,
-          "last_date": "2026-12-24",
-          "last": 1.68,
-          "percent": -0.592
+          "first_date": "2026-12-18",
+          "first": 1.7,
+          "last_date": "2026-12-25",
+          "last": 1.67,
+          "percent": -1.765
         },
         "30": {
-          "first_date": "2026-11-24",
+          "first_date": "2026-11-25",
           "first": 1.65,
-          "last_date": "2026-12-24",
-          "last": 1.68,
-          "percent": 1.818
+          "last_date": "2026-12-25",
+          "last": 1.67,
+          "percent": 1.212
         },
         "90": {
-          "first_date": "2026-09-25",
+          "first_date": "2026-09-26",
           "first": 1.8,
-          "last_date": "2026-12-24",
-          "last": 1.68,
-          "percent": -6.667
+          "last_date": "2026-12-25",
+          "last": 1.67,
+          "percent": -7.222
         }
       },
       "method": "100 × (last / first − 1); last observation on or before each calendar lookback. Missing history stays unavailable."
@@ -2094,8 +2111,8 @@
     {
       "name": "Compute Desk DESKH100",
       "sku": "H100",
-      "usd": 3.03,
-      "date": "2026-12-23",
+      "usd": 3.04,
+      "date": "2026-12-24",
       "terms": "US one-year rental index; General Index (GX); excludes hyperscalers",
       "source_url": "https://www.computedesk.com/indexes/h100"
     },
