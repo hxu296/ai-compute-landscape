@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-28T07:43:26.770293+00:00",
+  "checked_at": "2026-12-28T07:46:05.463291+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-28T07:43:26.770293+00:00",
-      "last_success": "2026-12-28T07:43:26.770293+00:00",
+      "checked_at": "2026-12-28T07:46:05.463291+00:00",
+      "last_success": "2026-12-28T07:46:05.463291+00:00",
       "max_age_days": 4,
       "sha256": "7edb25404c712171565dc043f238a64203fde78cc81dbc7ae5c6b38b4a612887",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "error",
-      "checked_at": "2026-12-28T07:43:26.770293+00:00",
+      "checked_at": "2026-12-28T07:46:05.463291+00:00",
       "last_success": "2026-12-26T18:03:45.830924+00:00",
       "max_age_days": 0,
       "sha256": "572680cf303226a8df5b603d802f6144b69f24819bab14389fc57756b6fd7ddd",
@@ -254,20 +254,28 @@
     }
   ],
   "headline": {
-    "id": "brief-2026-12-28",
+    "id": "new-york-data-center-law-stages-20261228",
     "date": "2026-12-28",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.67",
-    "summary": "The latest observation is dated 2026-12-26 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "New York signs data-center law; announced terms differ from posted text",
+    "summary": "New York’s bill record lists the Responsible Data Center Development Act as signed on December 23, Chapter 595. The posted legislative text pauses specified new environmental permits for large data centers defined at 20 MW for one year, with exceptions for existing approvals and projects already under construction. The Governor’s December 24 announcement instead describes a negotiated framework with a 36 MW threshold and a six-month extension after environmental review, alongside community and utility-cost protections. The same announcement refers to chapter-amendment negotiations. These texts describe different stages and should not be collapsed into one settled threshold. This review confirms the signing but leaves the final amendment text and project-specific applicability unresolved; no particular facility shutdown or capacity loss is inferred.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
-        "date": "2026-12-26"
+        "title": "Official A11560 actions and posted bill text",
+        "url": "https://www.nysenate.gov/legislation/bills/2025/A11560",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Governor announcement and chapter-amendment agreement",
+        "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+        "date": "2026-12-24"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "analysis",
+    "impact_score": 3,
+    "impact_reason": "A substantial statewide development constraint, with material differences between the posted text and announced negotiated terms.",
+    "confidence": "High for the recorded signing and the two primary-source texts; amendment implementation and site-specific application remain unresolved.",
+    "event_date": "2026-12-23",
+    "event_date_scope": "Recorded signing December 23; Governor announcement December 24; editorial publication December 28."
   }
 }

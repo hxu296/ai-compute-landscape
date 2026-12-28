@@ -152,8 +152,8 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-28T07:43:26.770293+00:00",
-        "last_success": "2026-12-28T07:43:26.770293+00:00",
+        "checked_at": "2026-12-28T07:46:05.463291+00:00",
+        "last_success": "2026-12-28T07:46:05.463291+00:00",
         "max_age_days": 4,
         "sha256": "7edb25404c712171565dc043f238a64203fde78cc81dbc7ae5c6b38b4a612887",
         "url": "https://data-api.compute-index.com/public/indices"
@@ -272,7 +272,7 @@
       ],
       "health": {
         "state": "error",
-        "checked_at": "2026-12-28T07:43:26.770293+00:00",
+        "checked_at": "2026-12-28T07:46:05.463291+00:00",
         "last_success": "2026-12-26T18:03:45.830924+00:00",
         "max_age_days": 0,
         "sha256": "572680cf303226a8df5b603d802f6144b69f24819bab14389fc57756b6fd7ddd",
@@ -285,21 +285,89 @@
     "schema_version": 2,
     "items": [
       {
-        "id": "brief-2026-12-28",
+        "id": "new-york-data-center-law-stages-20261228",
         "date": "2026-12-28",
-        "impact_score": 1,
-        "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-        "title": "Daily market brief: SemiAnalysis H100 at $3.67",
-        "summary": "The latest observation is dated 2026-12-26 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+        "title": "New York signs data-center law; announced terms differ from posted text",
+        "summary": "New York’s bill record lists the Responsible Data Center Development Act as signed on December 23, Chapter 595. The posted legislative text pauses specified new environmental permits for large data centers defined at 20 MW for one year, with exceptions for existing approvals and projects already under construction. The Governor’s December 24 announcement instead describes a negotiated framework with a 36 MW threshold and a six-month extension after environmental review, alongside community and utility-cost protections. The same announcement refers to chapter-amendment negotiations. These texts describe different stages and should not be collapsed into one settled threshold. This review confirms the signing but leaves the final amendment text and project-specific applicability unresolved; no particular facility shutdown or capacity loss is inferred.",
         "sources": [
           {
-            "title": "SemiAnalysis H100",
-            "url": "https://gpu-index.semianalysis.com/",
-            "date": "2026-12-26"
+            "title": "Official A11560 actions and posted bill text",
+            "url": "https://www.nysenate.gov/legislation/bills/2025/A11560",
+            "date": "2026-12-23"
+          },
+          {
+            "title": "Governor announcement and chapter-amendment agreement",
+            "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+            "date": "2026-12-24"
           }
         ],
-        "status": "automated",
-        "kind": "market_brief"
+        "status": "reviewed",
+        "kind": "analysis",
+        "impact_score": 3,
+        "impact_reason": "A substantial statewide development constraint, with material differences between the posted text and announced negotiated terms.",
+        "confidence": "High for the recorded signing and the two primary-source texts; amendment implementation and site-specific application remain unresolved.",
+        "event_date": "2026-12-23",
+        "event_date_scope": "Recorded signing December 23; Governor announcement December 24; editorial publication December 28."
+      },
+      {
+        "id": "new-era-powered-land-lease-20261228",
+        "date": "2026-12-28",
+        "title": "New Era signs a 180 MW powered-land lease",
+        "summary": "New Era’s December 23 release reports a 15-year lease for 180 MW of critical IT capacity, with approximately $5.2 billion of initial-term revenue. Its unnamed AI tenant supplies and operates the compute and pays for the full leased capacity regardless of use. Powered pads are expected in September 2027; rent starts within 60 days of delivery. This is future infrastructure rent, not chip-inclusive GPU revenue or capacity already online. The approximately $10.2 billion figure requires both extension options. Up to $200 million of post-lease financing remains subject to lender approval and other conditions.",
+        "sources": [
+          {
+            "title": "New Era company release",
+            "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+            "date": "2026-12-23"
+          }
+        ],
+        "status": "reviewed",
+        "kind": "analysis",
+        "impact_score": 3,
+        "impact_reason": "A substantial regional infrastructure lease with defined tenant responsibilities; delivery and financing conditions remain material.",
+        "confidence": "Primary disclosure supports the stated terms; future execution remains conditional.",
+        "event_date": "2026-12-23",
+        "event_date_scope": "Disclosure or board-decision date; Source review began December 24; editorial publication December 28. Future targets are not current capacity."
+      },
+      {
+        "id": "sk-hynix-external-ai-fund-20261228",
+        "date": "2026-12-28",
+        "title": "SK hynix plans $10B of external AI-fund contributions",
+        "summary": "SK hynix’s December 24 DART filing records a December 23 board decision to contribute $10 billion through an external AI and semiconductor fund. Cash contributions are planned quarterly after fund formation during January–December 2027. The filing allows the amount and period to change with investment progress and business conditions. Its KRW 13.4 trillion figure is the company’s conversion using its stated December 22 rate, not another commitment to add. This is planned indirect financial investment; it does not establish additional factory capex, memory shipments, installed GPUs or money already deployed. Individual investees and a fund manager are not identified in the filing.",
+        "sources": [
+          {
+            "title": "SK hynix DART filing, receipt 20261224800001",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+            "date": "2026-12-24"
+          }
+        ],
+        "status": "reviewed",
+        "kind": "analysis",
+        "impact_score": 3,
+        "impact_reason": "A large investment allocation within the AI and semiconductor ecosystem, with revisable timing and no disclosed physical-capacity delivery.",
+        "confidence": "Primary disclosure supports the stated terms; future execution remains conditional.",
+        "event_date": "2026-12-23",
+        "event_date_scope": "Disclosure or board-decision date; Source review began December 24; editorial publication December 28. Future targets are not current capacity."
+      },
+      {
+        "id": "freedom-kazakhstan-conditional-buildout-20261228",
+        "date": "2026-12-28",
+        "title": "Freedom details an export-dependent Kazakhstan compute plan",
+        "summary": "Freedom’s December 23 update describes a planned approximately $400 million order covering 432 B300-powered servers, with delivery subject to U.S. export approval. Servers are not a disclosed GPU count. Its estimated $2 billion Sovereign AI Hub remains a preliminary, non-binding development, rather than an operating 100 MW AI installation. Financing of up to $1.16 billion covers seven projects; $700 million received in November is escrowed and subject to release conditions. Neither amount is funding assigned entirely to the hub. Public GPU-cloud service is targeted for 2027, conditional on approvals, equipment, financing and infrastructure readiness; customer interest is not signed demand.",
+        "sources": [
+          {
+            "title": "Freedom Holding infrastructure update",
+            "url": "https://ir.freedomholdingcorp.com/press-releases/detail/138/freedom-holding-corp-details-planned-400-million-nvidia",
+            "date": "2026-12-23"
+          }
+        ],
+        "status": "reviewed",
+        "kind": "analysis",
+        "impact_score": 3,
+        "impact_reason": "A substantial regional compute-development plan whose export approval, project allocation of finance and customer commitments remain uncertain.",
+        "confidence": "Primary disclosure supports the stated terms; future execution remains conditional.",
+        "event_date": "2026-12-23",
+        "event_date_scope": "Disclosure or board-decision date; Source review began December 24; editorial publication December 28. Future targets are not current capacity."
       },
       {
         "id": "brief-2026-12-27",
@@ -1924,7 +1992,7 @@
       }
     ]
   },
-  "checked_at": "2026-12-28T07:43:26.770293+00:00",
+  "checked_at": "2026-12-28T07:46:05.463291+00:00",
   "market_checks": [
     {
       "name": "Compute Desk H100",
