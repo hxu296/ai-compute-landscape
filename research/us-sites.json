@@ -3,9 +3,9 @@
   "source_url": "https://epoch.ai/data/data_centers/data_centers.zip",
   "dataset_url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI)",
-  "retrieved_utc": "2026-12-27T18:28:18+00:00",
-  "now_date": "2026-12-27",
-  "response_sha256": "d7ea9892dd78e156ba6b927ddfbeb0d3924a9c1c455f0de56c202ad59fad0117",
+  "retrieved_utc": "2026-12-28T07:43:30+00:00",
+  "now_date": "2026-12-28",
+  "response_sha256": "8e4cc8d2be084cc694b75b41c09a5fceeacf0d4eded056f6c1352d116e101a28",
   "years": [
     "2025",
     "2026",

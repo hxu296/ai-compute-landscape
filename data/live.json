@@ -152,9 +152,9 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-27T18:28:14.051770+00:00",
-        "last_success": "2026-12-27T18:28:14.051770+00:00",
-        "max_age_days": 3,
+        "checked_at": "2026-12-28T07:43:26.770293+00:00",
+        "last_success": "2026-12-28T07:43:26.770293+00:00",
+        "max_age_days": 4,
         "sha256": "7edb25404c712171565dc043f238a64203fde78cc81dbc7ae5c6b38b4a612887",
         "url": "https://data-api.compute-index.com/public/indices"
       }
@@ -272,7 +272,7 @@
       ],
       "health": {
         "state": "error",
-        "checked_at": "2026-12-27T18:28:14.051770+00:00",
+        "checked_at": "2026-12-28T07:43:26.770293+00:00",
         "last_success": "2026-12-26T18:03:45.830924+00:00",
         "max_age_days": 0,
         "sha256": "572680cf303226a8df5b603d802f6144b69f24819bab14389fc57756b6fd7ddd",
@@ -284,6 +284,23 @@
   "daily": {
     "schema_version": 2,
     "items": [
+      {
+        "id": "brief-2026-12-28",
+        "date": "2026-12-28",
+        "impact_score": 1,
+        "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
+        "title": "Daily market brief: SemiAnalysis H100 at $3.67",
+        "summary": "The latest observation is dated 2026-12-26 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+        "sources": [
+          {
+            "title": "SemiAnalysis H100",
+            "url": "https://gpu-index.semianalysis.com/",
+            "date": "2026-12-26"
+          }
+        ],
+        "status": "automated",
+        "kind": "market_brief"
+      },
       {
         "id": "brief-2026-12-27",
         "date": "2026-12-27",
@@ -1907,7 +1924,7 @@
       }
     ]
   },
-  "checked_at": "2026-12-27T18:28:14.051770+00:00",
+  "checked_at": "2026-12-28T07:43:26.770293+00:00",
   "market_checks": [
     {
       "name": "Compute Desk H100",

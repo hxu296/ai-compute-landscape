@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "retrieved_utc": "2026-12-27T18:28:18+00:00",
+  "retrieved_utc": "2026-12-28T07:43:30+00:00",
   "method": "One run per model: across GB200 and GB300 NVL72, the AgentX run with the highest output tokens/s per physical GPU above 50 tokens/s/user (reciprocal P90 ITL). Fixed-rate whole-group extrapolation; no quality equivalence or uncached-prefill calibration.",
   "api_contract_url": "https://inferencex.semianalysis.com/api",
   "query_manifest": {
     "DeepSeek-V4-Pro": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4-Pro",
       "response_rows": 935,
-      "response_sha256": "7ecd461204920b865658e2d2ba69c1f810c2d98d8b6331ecacb81709bf93a399"
+      "response_sha256": "a445d0c74677401d5db510664046ac7b6fa7ad7a95ea3874bb12d68b4097bf2c"
     },
     "DeepSeek-V4.1-Flash": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash",
@@ -27,7 +27,7 @@
     "Qwen3.8-Flash-Next": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Qwen3.8-Flash-Next",
       "response_rows": 156,
-      "response_sha256": "b27eae764e08448536de22d1c1afe31c2e4212c4823d3c851a8f92eba0e83096"
+      "response_sha256": "35be0a0ca688fb38c78b5de288701c616ae8fa313cef211974d1feece58a33ad"
     }
   },
   "unavailable": [
