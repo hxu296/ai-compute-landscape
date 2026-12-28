@@ -2,6 +2,41 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "ltn-nvidia-india-platform-launch-20261228",
+      "date": "2026-12-28",
+      "impact_score": 3,
+      "impact_reason": "A major Indian engineering group and NVIDIA are developing an AI infrastructure platform with disclosed equity participation and customer deployment plans. Its regional supply implications are substantial, while construction, delivery and utilization remain execution risks.",
+      "confidence": "The launch, equity allotment and earlier Chennai plans are documented by company and exchange sources. Future capacity and commissioning remain company targets.",
+      "title": "L&T launches NVIDIA-backed LTN Compute; gigawatt-scale capacity remains a plan",
+      "summary": "L&T’s Vyoma.AI unveiled LTN Compute on December 28, proposing an Indian AI factory aligned with NVIDIA DSX. The launch extends an existing development program rather than confirming a gigawatt of operating supply. A December 14 exchange filing records NVIDIA’s ₹218.60 crore equity subscription for 14.04% and Vyoma’s additional ₹1,238.50 crore subscription, leaving Vyoma with 85.96%; these are dated share allotments, not the factory’s total construction budget. Earlier evidence gives the nearer-term delivery context: on October 27 management described a Chennai plan for over 10,000 B300 GPUs, a Together AI agreement for a significant portion, and a January 2027 commissioning target. A November 23 release separately described an additional multi-year deployment for an unnamed inference provider within the cluster, with Phase 1 designed for 250 MW and 150 MVA of power infrastructure readiness. The November customer is not assumed to be Together AI, and its deployment is not another cluster to add. Design power, apparent-power infrastructure and planned GPUs do not establish energized AI IT capacity or delivered inventory. This strengthens India’s prospective compute offering; the launch supplies no confirmation that the earlier commissioning target has been achieved.",
+      "sources": [
+        {
+          "title": "L&T unveils NVIDIA-backed LTN Compute",
+          "url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "L&T LTN equity subscription and allotment",
+          "url": "https://nsearchives.nseindia.com/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "L&T October 27 FY27 earnings call",
+          "url": "https://investors.larsentoubro.com/upload/Analysttrans/FY2027AnalysttransL%26T%20Q2FY27%20Earnings%20Call%20Transcript.pdf",
+          "date": "2026-10-27"
+        },
+        {
+          "title": "L&T Chennai additional GPU deployment engagement",
+          "url": "https://nsearchives.nseindia.com/corporate/PAM_23112026093338_PressRelease23112026.pdf",
+          "date": "2026-11-23"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "event_date": "2026-12-28",
+      "event_date_scope": "LTN platform unveiling; equity allotment December14 and earlier development targets separately dated"
+    },
+    {
       "id": "new-york-data-center-law-stages-20261228",
       "date": "2026-12-28",
       "title": "New York signs data-center law; announced terms differ from posted text",
