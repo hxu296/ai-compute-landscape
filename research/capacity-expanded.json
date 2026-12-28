@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "retrieved_utc": "2026-12-28T07:43:30+00:00",
+  "retrieved_utc": "2026-12-28T23:21:21+00:00",
   "method": "One run per model: across GB200 and GB300 NVL72, the AgentX run with the highest output tokens/s per physical GPU above 50 tokens/s/user (reciprocal P90 ITL). Fixed-rate whole-group extrapolation; no quality equivalence or uncached-prefill calibration.",
   "api_contract_url": "https://inferencex.semianalysis.com/api",
   "query_manifest": {
     "DeepSeek-V4-Pro": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4-Pro",
       "response_rows": 935,
-      "response_sha256": "a445d0c74677401d5db510664046ac7b6fa7ad7a95ea3874bb12d68b4097bf2c"
+      "response_sha256": "4f94344d425079479ac46ed62407855de7958bdb83717c48d34e60c4dbb84182"
     },
     "DeepSeek-V4.1-Flash": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash",
       "response_rows": 318,
-      "response_sha256": "f69ba7e6aea436a6da38ff5ac80f75a6581df1119d023f0f8e4af6cd1a9b4c8e"
+      "response_sha256": "e1f30aa1cfceffa94ec4d5a4c398323f7be4259c393c4ce732dd1eb87d68b68a"
     },
     "GLM-5.2": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=GLM-5.2",
       "response_rows": 200,
-      "response_sha256": "7e047b28f55cb337e09ae4e31db9008f76faf59dadf6b0702b40c0a3f12440be"
+      "response_sha256": "0f1c8a79d835d39fc5c8224f3c9e791003119f9f5d578590ec798d147a3d340f"
     },
     "Kimi-K3": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Kimi-K3",
       "response_rows": 114,
-      "response_sha256": "b201b71cee62eebf51b22add15552eb1c4e88c81992e346c04db1c245eb31107"
+      "response_sha256": "b84f4c3cb321721e8b32ea1bb2a28f65a1d51fa5cec72fb85e5db6f19ef9b0a7"
     },
     "Qwen3.8-Flash-Next": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Qwen3.8-Flash-Next",
       "response_rows": 156,
-      "response_sha256": "35be0a0ca688fb38c78b5de288701c616ae8fa313cef211974d1feece58a33ad"
+      "response_sha256": "4311c66f0aa9c61d7e82be1c9f32db8ad4cd682cbd62cc1a2542188d69276c68"
     }
   },
   "unavailable": [
@@ -102,6 +102,7 @@
           "p90_qps": 44,
           "p90_tpot": 0.01776,
           "p90_input_tokens": 278600.8,
+          "p90_e2e_norm_intvty": 13.80533773892515,
           "p90_full_response_itl": 0.01779,
           "p90_full_response_intvty": 56.21064,
           "p90_output_tokens_actual": 2265.4,
@@ -164,6 +165,7 @@
           "kv_offload_dram_gb": 3759,
           "median_input_tokens": 91606,
           "output_tput_per_gpu": 2726.28335,
+          "p75_e2e_norm_intvty": 22.192786547919734,
           "total_prompt_tokens": 15862146481,
           "allocated_cpu_dram_gb": 536,
           "p75_full_response_itl": 0.01703,
@@ -701,6 +703,7 @@
           "p90_qps": 15,
           "p90_tpot": 0.01115,
           "p90_input_tokens": 290707,
+          "p90_e2e_norm_intvty": 20.560435043885793,
           "p90_full_response_itl": 0.01118,
           "p90_full_response_intvty": 89.42647,
           "p90_output_tokens_actual": 2348.5,
@@ -762,6 +765,7 @@
           "kv_offload_dram_gb": 2332,
           "median_input_tokens": 98666,
           "output_tput_per_gpu": 1145.3784249999999,
+          "p75_e2e_norm_intvty": 40.71515986888648,
           "total_prompt_tokens": 9722715378,
           "allocated_cpu_dram_gb": 819,
           "p75_full_response_itl": 0.01064,
@@ -898,6 +902,7 @@
           "p90_tpot": 0.01714,
           "p90_power_w": 1123.57,
           "p90_input_tokens": 283308,
+          "p90_e2e_norm_intvty": 15.329862960569992,
           "p90_full_response_itl": 0.01715,
           "p90_total_gpu_power_w": 44942.818,
           "p90_full_response_intvty": 58.30768,
@@ -966,6 +971,7 @@
           "decode_gpu_energy_j": 90477625.24,
           "median_input_tokens": 97590,
           "output_tput_per_gpu": 296.00966666666665,
+          "p75_e2e_norm_intvty": 27.113990747123047,
           "prefill_avg_power_w": 1056.074,
           "total_prompt_tokens": 3524111837,
           "prefill_gpu_energy_j": 61505797.528,
