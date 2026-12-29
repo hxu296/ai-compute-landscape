@@ -152,8 +152,8 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2026-12-29T13:48:57.089126+00:00",
-        "last_success": "2026-12-29T13:48:57.089126+00:00",
+        "checked_at": "2026-12-29T20:46:26.541801+00:00",
+        "last_success": "2026-12-29T20:46:26.541801+00:00",
         "max_age_days": 1,
         "sha256": "1cde196bc1ac7c2aca0aafe7dc811a31c9dffa2039f2f6f3b7ca0cf24963f8e1",
         "url": "https://data-api.compute-index.com/public/indices"
@@ -272,7 +272,7 @@
       ],
       "health": {
         "state": "error",
-        "checked_at": "2026-12-29T13:48:57.089126+00:00",
+        "checked_at": "2026-12-29T20:46:26.541801+00:00",
         "last_success": "2026-12-26T18:03:45.830924+00:00",
         "max_age_days": 0,
         "sha256": "572680cf303226a8df5b603d802f6144b69f24819bab14389fc57756b6fd7ddd",
@@ -2052,7 +2052,7 @@
       }
     ]
   },
-  "checked_at": "2026-12-29T13:48:57.089126+00:00",
+  "checked_at": "2026-12-29T20:46:26.541801+00:00",
   "market_checks": [
     {
       "name": "Compute Desk H100",
