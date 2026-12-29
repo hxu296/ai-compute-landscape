@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_utc": "2026-12-28T23:21:21+00:00",
+  "retrieved_utc": "2026-12-29T13:49:01+00:00",
   "method": "One run per model: across GB200 and GB300 NVL72, the AgentX run with the highest output tokens/s per physical GPU above 50 tokens/s/user (reciprocal P90 ITL). Fixed-rate whole-group extrapolation; no quality equivalence or uncached-prefill calibration.",
   "api_contract_url": "https://inferencex.semianalysis.com/api",
   "query_manifest": {
@@ -12,17 +12,17 @@
     "DeepSeek-V4.1-Flash": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash",
       "response_rows": 318,
-      "response_sha256": "e1f30aa1cfceffa94ec4d5a4c398323f7be4259c393c4ce732dd1eb87d68b68a"
+      "response_sha256": "37f445864d7fdee2329821cfda95a924b82581740cc370e414e91ff16e608016"
     },
     "GLM-5.2": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=GLM-5.2",
       "response_rows": 200,
-      "response_sha256": "0f1c8a79d835d39fc5c8224f3c9e791003119f9f5d578590ec798d147a3d340f"
+      "response_sha256": "ee0762ffd43712518c2e25a10fea52274edd13645d0cfef216f17754178fdebd"
     },
     "Kimi-K3": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Kimi-K3",
       "response_rows": 114,
-      "response_sha256": "b84f4c3cb321721e8b32ea1bb2a28f65a1d51fa5cec72fb85e5db6f19ef9b0a7"
+      "response_sha256": "8e6bdfae39f3ff581ba236266ec5f8fd45d0d188a3f3bcddc1a92c58e8a47b6d"
     },
     "Qwen3.8-Flash-Next": {
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Qwen3.8-Flash-Next",
@@ -861,8 +861,8 @@
       "api_url": "https://inferencex.semianalysis.com/api/v1/benchmarks?model=Kimi-K3",
       "mean_input_tokens": 135837.55081,
       "mean_output_tokens_actual": 996.51904,
-      "gpu_cache_hit_rate": 0.07335399039589814,
-      "external_cache_hit_rate": 0.90492,
+      "gpu_cache_hit_rate": 0.14085871342895454,
+      "external_cache_hit_rate": 0.8156963993881516,
       "offload_mode": "on",
       "kv_offloading": "dram",
       "physical_count_note": "Job topology: 2P (TP8/DCP8/EP8) x 3D (TP8/DCP8) = 40 GPUs.",
@@ -981,7 +981,7 @@
           "p75_total_gpu_power_w": 44126.144,
           "p95_full_response_itl": 0.01757,
           "std_full_response_itl": 0.00259,
-          "gpu_kv_cache_usage_pct": 0.93348,
+          "gpu_kv_cache_usage_pct": 0.9335,
           "joules_per_input_token": 0.043248,
           "joules_per_total_token": 0.042933,
           "mean_full_response_itl": 0.01501,
@@ -999,8 +999,7 @@
           "mean_full_response_intvty": 66.6087,
           "mean_output_tokens_actual": 996.51904,
           "output_tput_per_total_gpu": 177.6058,
-          "server_cpu_cache_hit_rate": 0.9049200706558059,
-          "server_gpu_cache_hit_rate": 0.07335399039589814,
+          "server_gpu_cache_hit_rate": 0.14085871342895454,
           "kv_offload_backend_version": "0.3.13.post1",
           "p75_output_tokens_expected": 1374.25,
           "p95_output_tokens_expected": 5498,
@@ -1012,10 +1011,16 @@
           "median_output_tokens_actual": 409,
           "power_metric_schema_version": 2,
           "decode_allocated_cpu_dram_gb": 171,
+          "server_cache_hit_rate_source": "trace_counters",
+          "server_counter_pair_verified": 1,
           "median_output_tokens_expected": 528,
+          "server_metrics_ingest_version": 1,
           "decode_joules_per_output_token": 3.509477,
           "prefill_joules_per_input_token": 0.017502,
-          "server_external_cache_hit_rate": 0.90492
+          "server_external_cache_hit_rate": 0.8156963993881516,
+          "server_cache_worker_excess_requests": 51,
+          "server_counter_status": "verified",
+          "server_cache_available": true
         },
         "workers": null,
         "power_invalid_reasons": null,
