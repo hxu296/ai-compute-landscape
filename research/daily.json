@@ -2,6 +2,56 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "oracle-broadcom-undrawn-vendor-credit-20261230",
+      "date": "2026-12-30",
+      "impact_score": 4,
+      "impact_reason": "A financing commitment of this scale makes equipment suppliers a material source of AI infrastructure credit; counterparty identity and later funding remain unconfirmed.",
+      "confidence": "Both regulatory filings establish their own terms; matching disclosures support comparison but do not establish a common counterparty.",
+      "title": "Oracle and Broadcom disclose matching $15.7B credit limits; counterparties remain unnamed",
+      "summary": "Oracle’s December 15 filing describes up to $15.7 billion of supplier credit for approved data-center equipment purchases, at 5.50% interest, with no borrowing outstanding on November 30. Broadcom’s December 16 filing separately describes up to $15.7 billion of customer financing for AI racks, undrawn on November 1. Both allow draws through March 29, 2029, five-year tranche maturities and first-priority equipment liens. The matching terms are consistent with a shared transaction, but neither filing names the other company, a chip model or an end customer. They therefore do not verify reports of an OpenAI-specific purchase or establish two additive facilities. These dated commitments illustrate how supplier credit can support equipment deployment while leaving repayment exposure with the lender; they do not establish cash received, later drawdowns or installed compute.",
+      "sources": [
+        {
+          "title": "Oracle fiscal Q2 2027 Form 10-Q, Note4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Broadcom fiscal 2026 Form 10-K, Loan Commitment p79",
+          "url": "https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635123acbd29",
+          "date": "2026-12-16"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "event_date": "2026-11-30",
+      "event_date_scope": "Oracle undrawn balance date; Broadcom undrawn balance is November1; filings December15–16"
+    },
+    {
+      "id": "duos-axe-columbus-revised-funding-20261230",
+      "date": "2026-12-30",
+      "impact_score": 3,
+      "impact_reason": "The revised funding and on-site power plan materially change delivery conditions for a regional 10MW project; capacity and revenue remain conditional.",
+      "confidence": "Duos’s release and Axe’s subsequent SEC filing support the terms; neither establishes payment receipt or completed service.",
+      "title": "Duos revises 10MW Columbus deal around customer advances and fuel-cell power",
+      "summary": "Duos’s December 23 release replaces July’s Columbus expansion terms with a five-year, approximately $127 million agreement: $102 million base rent plus a $25 million installation charge. The 10 MW is critical IT capacity planned for mid-June 2027 readiness, with recurring revenue expected in Q3. A $65 million upfront obligation combines that installation charge with $40 million accelerated from Axe Compute’s separate GPU-business acquisition debt; the latter is not additional hosting revenue. Axe’s December 28 filing dates the order December 21, says the $40 million is due within ten business days and expects to use cash on hand. Receipt is not confirmed. Duos expects those funds to cover construction without new debt or equity, while Axe supplies fuel cells and fuel. Delivery, acceptance and refund provisions keep the project conditional.",
+      "sources": [
+        {
+          "title": "Duos revised Columbus agreement release",
+          "url": "https://ir.duostechnologies.com/sec-filings/all-sec-filings/content/0001079973-26-001664/ex99x1.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Axe Compute December28 Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326008281/f8k_122826.htm",
+          "date": "2026-12-28"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "event_date": "2026-12-21",
+      "event_date_scope": "Service order execution; Duos release December23 and Axe filing December28"
+    },
+    {
       "id": "digipowerx-deposit-delivery-timing-20261229",
       "date": "2026-12-29",
       "impact_score": 3,

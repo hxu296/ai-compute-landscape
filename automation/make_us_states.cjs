@@ -11,7 +11,11 @@
    a U.S. Government work in the public domain. Projection and path code: d3-geo 3 (ISC); topology decoding and
    simplification: topojson-client 3 / topojson-simplify 3 (ISC).
 
-   City positions: U.S. Census Bureau 2024 Gazetteer Files (public domain),
+   Starbase, TX: Census ACS26 incorporated-place internal point (January 1, 2026),
+   https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_incplace_tx.html
+   (INTPTLAT/INTPTLON; GEOID 4870070). A city locator, not a data-center parcel.
+
+   Other city positions: U.S. Census Bureau 2024 Gazetteer Files (public domain),
    https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip
    (INTPTLAT/INTPTLONG internal point of the incorporated place or CDP). Four cities are not Census places; they use
    the internal point of the ZIP Code Tabulation Area named in the site's Epoch address, from
@@ -55,6 +59,7 @@ const CITIES = {
   'Ridgeland, MS': [32.423676, -90.161773], 'Rosemount, MN': [44.745814, -93.068864], 'San Antonio, TX': [29.462809, -98.524635],
   'Sandston, VA': [37.513062, -77.313008], 'Springfield, NE': [41.107246, -96.148539], 'Sterling, VA': [39.004733, -77.405368],
   'St. Francisville, LA': [30.784234, -91.376417], 'Abernathy, TX': [33.826811, -101.85205],
+  'Starbase, TX': [25.9751956, -97.1978052], // Census ACS26, GEOID 4870070
   'Temple, TX': [31.104936, -97.388512], 'The Dalles, OR': [45.598386, -121.152411], 'Trenton, SC': [33.740557, -81.840937],
   'Vineland, NJ': [39.465007, -74.997115], 'Warren, OH': [41.239564, -80.816015]};
 
@@ -83,7 +88,7 @@ for (const [k, [lat, lon]] of Object.entries(CITIES)) {
 }
 const meta = {width: W, height: H, projection: `d3.geoAlbersUsa fitted to width ${W} (${M}px margin), height ${H}`,
   geometry: `us-atlas 3.0.1 states-10m (ISC; from U.S. Census Bureau cartographic boundaries, public domain), simplified to spherical triangle area >= ${arg('--min-weight', 5e-7)} sr`,
-  cities: 'U.S. Census Bureau 2024 Gazetteer place / ZCTA internal points (public domain)'};
+  cities: 'U.S. Census Bureau 2024 Gazetteer place / ZCTA internal points; Starbase: Census ACS26 incorporated-place internal point (public domain)'};
 const js = '// Generated once by automation/make_us_states.cjs; do not edit by hand.\n' +
   'window.US_MAP_META = ' + JSON.stringify(meta) + ';\n' +
   'window.US_STATES = ' + JSON.stringify(out) + ';\n' +

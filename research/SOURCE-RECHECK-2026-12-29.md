@@ -17,3 +17,8 @@ The [GovInfo status record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BI
 No enacted New York chapter amendment was confirmed. The primary A11560 page request returned 403; the existing qualified story remains. A separate prefiled tax-repeal proposal does not establish passage of the negotiated amendment or a new operative threshold.
 
 Other discovery leads included DMG’s engineering/conversion update, a Malaysian fundraising-mandate termination and reports about chip-export politics and customer consolidation. These were not promoted to additional major stories without a completed primary review. No unverified market-wide conclusion is inferred.
+
+
+## December30 correction
+
+The corrected BIS agency query returns one December29 battery-investigation comment extension for December23–29, replacing the zero-result description above. It is unrelated to section1758A(f); neither requested milestone was confirmed. See the [December30 review](SOURCE-RECHECK-2026-12-30.md) for the reproducible query.
