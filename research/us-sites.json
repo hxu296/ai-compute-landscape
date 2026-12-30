@@ -3,9 +3,9 @@
   "source_url": "https://epoch.ai/data/data_centers/data_centers.zip",
   "dataset_url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI)",
-  "retrieved_utc": "2026-12-29T20:46:30+00:00",
-  "now_date": "2026-12-29",
-  "response_sha256": "b8179356793372a9387b099d090105237e6881737be260fd95997301dd13418a",
+  "retrieved_utc": "2026-12-30T13:48:54+00:00",
+  "now_date": "2026-12-30",
+  "response_sha256": "7752de82896e0fac6c31570df326f52bdabb69bdbd5e6023189a2772c7e08601",
   "years": [
     "2025",
     "2026",
@@ -18,7 +18,7 @@
   "series_end": "2030-03-30",
   "unit": "MW facility power (Epoch \"Power (MW)\"); H100 equivalents as published by Epoch; capex_busd in billions of 2025 USD (Epoch \"Total capital cost\")",
   "method": "Epoch AI frontier data-center tracker, US sites (Country = United States). Each value is the latest dated observation or Epoch projection on or before the date: year end for 2025-2028, the retrieval date for \"now\"; \"final\" is the last projected level (to 2030). A site before its first observation counts 0 MW; a blank cell is skipped, not read as zero. State is parsed from the Address field (2-letter code or full state name). Where the address names none, a reviewed override applies only if the site's own Epoch \"Selected Sources\" text names the state (state_basis \"source text\") or the site name does unambiguously (\"site name\"); the supporting text is kept in state_evidence. Sites with no supported state keep state null and are listed in \"unlocated\". Power is Epoch facility power (\"Power (MW)\" in data_center_timelines.csv); the \"Current power (MW)\" column of data_centers.csv is IT power and is not used. Each site also carries \"series\": its facility MW at every dated change (latest observation on or before a date gives the level); dates after the retrieval date are Epoch projections. \"capex_busd\" and \"capex_series\" are Epoch's estimated total capital cost (compute + construction, billions of 2025 USD, rounded to 0.01) by the same rule; they are Epoch model estimates, not company-reported spend. A blank cell is skipped, not read as zero. Covers tracked frontier campuses only, not every data center. Planned levels are Epoch projections and can slip.",
-  "us_sites": 79,
+  "us_sites": 80,
   "unlocated": 1,
   "unlocated_sites": [
     "Anthropic Barber Lake"
@@ -36,29 +36,29 @@
   "states": {
     "TX": {
       "name": "Texas",
-      "sites": 14,
+      "sites": 15,
       "mw": {
         "2025": 805.0,
         "2026": 2716.8,
-        "2027": 5702.3,
-        "2028": 8674.3,
-        "final": 8874.3,
+        "2027": 6450.3,
+        "2028": 9422.3,
+        "final": 9622.3,
         "now": 2476.8
       },
       "h100e": {
         "2025": 678401,
         "2026": 2439410,
-        "2027": 7627586,
-        "2028": 13939615,
-        "final": 14099167,
+        "2027": 10189486,
+        "2028": 17107882,
+        "final": 17267434,
         "now": 2204948
       },
       "capex_busd": {
         "2025": 22.58,
         "2026": 74.8,
-        "2027": 158.67,
-        "2028": 238.25,
-        "final": 243.25,
+        "2027": 180.45,
+        "2028": 260.03,
+        "final": 265.03,
         "now": 68.44
       },
       "largest": "OpenAI Stargate Shackelford"
@@ -77,9 +77,9 @@
       "h100e": {
         "2025": 1118458,
         "2026": 1949403,
-        "2027": 4352405,
-        "2028": 5010563,
-        "final": 5010563,
+        "2027": 4639188,
+        "2028": 5413496,
+        "final": 5413496,
         "now": 1949403
       },
       "capex_busd": {
@@ -193,9 +193,9 @@
       "h100e": {
         "2025": 301162,
         "2026": 1244800,
-        "2027": 4032611,
-        "2028": 4032611,
-        "final": 5145900,
+        "2027": 4339682,
+        "2028": 4339682,
+        "final": 5452971,
         "now": 411319
       },
       "capex_busd": {
@@ -223,8 +223,8 @@
         "2025": 0,
         "2026": 445680,
         "2027": 445680,
-        "2028": 4007075,
-        "final": 9752401,
+        "2028": 4173825,
+        "final": 9903992,
         "now": 445680
       },
       "capex_busd": {
@@ -281,8 +281,8 @@
         "2025": 0,
         "2026": 0,
         "2027": 341587,
-        "2028": 3177383,
-        "final": 5581506,
+        "2028": 3677817,
+        "final": 6505973,
         "now": 0
       },
       "capex_busd": {
@@ -657,9 +657,9 @@
       "h100e": {
         "2025": 35321,
         "2026": 81354,
-        "2027": 377969,
-        "2028": 377969,
-        "final": 377969,
+        "2027": 419404,
+        "2028": 419404,
+        "final": 419404,
         "now": 81354
       },
       "capex_busd": {
@@ -884,7 +884,7 @@
         "2027": 300.0,
         "2028": 300.0,
         "final": 300.0,
-        "now": 0.0
+        "now": 244.0
       },
       "h100e": {
         "2025": 0,
@@ -892,7 +892,7 @@
         "2027": 288530,
         "2028": 288530,
         "final": 288530,
-        "now": 0
+        "now": 234462
       },
       "capex_busd": {
         "2025": 0.0,
@@ -900,7 +900,7 @@
         "2027": 7.84,
         "2028": 7.84,
         "final": 7.84,
-        "now": 0.0
+        "now": 6.36
       },
       "largest": "Anthropic Barber Lake"
     }
@@ -927,8 +927,8 @@
         "2025": 0,
         "2026": 445680,
         "2027": 445680,
-        "2028": 1379485,
-        "final": 7124811,
+        "2028": 1546235,
+        "final": 7276402,
         "now": 445680
       },
       "capex_busd": {
@@ -998,8 +998,8 @@
         "2025": 0,
         "2026": 0,
         "2027": 0,
-        "2028": 2835796,
-        "final": 5239919,
+        "2028": 3336230,
+        "final": 6164386,
         "now": 0
       },
       "capex_busd": {
@@ -1081,8 +1081,8 @@
     },
     {
       "name": "Colossus 2",
-      "owner": "SpaceXAI",
-      "users": "Anthropic, Cursor, SpaceXAI, Reflection",
+      "owner": "SpaceXSI",
+      "users": "Anthropic, Cursor, SpaceXSI, Reflection",
       "city": "Memphis",
       "state": "TN",
       "state_basis": "address",
@@ -1273,9 +1273,9 @@
       "h100e": {
         "2025": 0,
         "2026": 0,
-        "2027": 1066195,
-        "2028": 4562911,
-        "final": 4562911,
+        "2027": 1253158,
+        "2028": 5356241,
+        "final": 5356241,
         "now": 0
       },
       "capex_busd": {
@@ -1392,9 +1392,9 @@
       "h100e": {
         "2025": 360499,
         "2026": 962035,
-        "2027": 2227662,
-        "2028": 2227662,
-        "final": 2227662,
+        "2027": 2418437,
+        "2028": 2418437,
+        "final": 2418437,
         "now": 962035
       },
       "capex_busd": {
@@ -1527,9 +1527,9 @@
       "h100e": {
         "2025": 0,
         "2026": 510479,
-        "2027": 2250549,
-        "2028": 2250549,
-        "final": 2250549,
+        "2027": 2557620,
+        "2028": 2557620,
+        "final": 2557620,
         "now": 0
       },
       "capex_busd": {
@@ -1676,9 +1676,9 @@
       "h100e": {
         "2025": 0,
         "2026": 0,
-        "2027": 2278929,
-        "2028": 2278929,
-        "final": 2278929,
+        "2027": 2637696,
+        "2028": 2637696,
+        "final": 2637696,
         "now": 0
       },
       "capex_busd": {
@@ -2007,9 +2007,9 @@
       "h100e": {
         "2025": 0,
         "2026": 0,
-        "2027": 1707933,
-        "2028": 1707933,
-        "final": 1707933,
+        "2027": 2006064,
+        "2028": 2006064,
+        "final": 2006064,
         "now": 0
       },
       "capex_busd": {
@@ -2220,6 +2220,61 @@
       ]
     },
     {
+      "name": "Starbase",
+      "owner": "SpaceXSI",
+      "users": "SpaceXSI",
+      "city": "Starbase",
+      "state": "TX",
+      "state_basis": "address",
+      "state_evidence": null,
+      "address": "40193 TX 4, Starbase, TX 78521",
+      "mw": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 748.0,
+        "2028": 748.0,
+        "final": 748.0,
+        "now": 0.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 1718039,
+        "2028": 1718039,
+        "final": 1718039,
+        "now": 0
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 21.78,
+        "2028": 21.78,
+        "final": 21.78,
+        "now": 0.0
+      },
+      "observations": 5,
+      "series": [
+        [
+          "2027-03-31",
+          374.0
+        ],
+        [
+          "2027-06-30",
+          748.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2027-03-31",
+          10.91
+        ],
+        [
+          "2027-06-30",
+          21.78
+        ]
+      ]
+    },
+    {
       "name": "Google Cedar Rapids",
       "owner": "Google",
       "users": "Google DeepMind",
@@ -2311,8 +2366,8 @@
         "2025": 0,
         "2026": 0,
         "2027": 197001,
-        "2028": 855159,
-        "final": 855159,
+        "2028": 971309,
+        "final": 971309,
         "now": 0
       },
       "capex_busd": {
@@ -2820,7 +2875,7 @@
     },
     {
       "name": "Colossus 1",
-      "owner": "SpaceXAI",
+      "owner": "SpaceXSI",
       "users": "Anthropic",
       "city": "Memphis",
       "state": "TN",
@@ -3507,7 +3562,7 @@
         "2027": 300.0,
         "2028": 300.0,
         "final": 300.0,
-        "now": 0.0
+        "now": 244.0
       },
       "h100e": {
         "2025": 0,
@@ -3515,7 +3570,7 @@
         "2027": 288530,
         "2028": 288530,
         "final": 288530,
-        "now": 0
+        "now": 234462
       },
       "capex_busd": {
         "2025": 0.0,
@@ -3523,7 +3578,7 @@
         "2027": 7.84,
         "2028": 7.84,
         "final": 7.84,
-        "now": 0.0
+        "now": 6.36
       },
       "observations": 5,
       "series": [
@@ -3567,9 +3622,9 @@
       "h100e": {
         "2025": 0,
         "2026": 0,
-        "2027": 545730,
-        "2028": 545730,
-        "final": 545730,
+        "2027": 641738,
+        "2028": 641738,
+        "final": 641738,
         "now": 0
       },
       "capex_busd": {
@@ -5131,9 +5186,9 @@
       "h100e": {
         "2025": 0,
         "2026": 0,
-        "2027": 232946,
-        "2028": 232946,
-        "final": 232946,
+        "2027": 274381,
+        "2028": 274381,
+        "final": 274381,
         "now": 0
       },
       "capex_busd": {
@@ -5670,8 +5725,8 @@
     },
     {
       "name": "xAI QTS Atlanta",
-      "owner": "SpaceXAI",
-      "users": "SpaceXAI",
+      "owner": "SpaceXSI",
+      "users": "SpaceXSI",
       "city": "Atlanta",
       "state": "GA",
       "state_basis": "address",
