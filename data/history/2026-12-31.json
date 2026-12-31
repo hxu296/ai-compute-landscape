@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-31T13:48:59.573681+00:00",
+  "checked_at": "2026-12-31T20:31:15.177103+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2026-12-31T13:48:59.573681+00:00",
-      "last_success": "2026-12-31T13:48:59.573681+00:00",
+      "checked_at": "2026-12-31T20:31:15.177103+00:00",
+      "last_success": "2026-12-31T20:31:15.177103+00:00",
       "max_age_days": 1,
       "sha256": "3f05ec3d5a7b77b3255c56f61d13bfc7c9da93262f6c737ce653560e2ac83ed6",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2026-12-31T13:48:59.573681+00:00",
-      "last_success": "2026-12-31T13:48:59.573681+00:00",
+      "checked_at": "2026-12-31T20:31:15.177103+00:00",
+      "last_success": "2026-12-31T20:31:15.177103+00:00",
       "max_age_days": 0,
       "sha256": "125e20ceb635261573213a4810dbaa7a45d7ab6d65005d49374e88fe9953d1ad",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
@@ -253,20 +253,43 @@
     }
   ],
   "headline": {
-    "id": "brief-2026-12-31",
+    "id": "fermi-matador-conditional-sublease-20261231",
     "date": "2026-12-31",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.71",
-    "summary": "The latest observation is dated 2026-12-31 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "Fermi signs 605MW sublease, removes land deadline and extends a separate loan test",
+    "summary": "Fermi’s December 30 release announces a sublease with an unnamed investment-grade hyperscaler for phased power delivery from Q3 2027 through Q2 2028. The December 29 ground lease identifies 605 MW of total facility power, including cooling and other loads; Fermi supplies powered pads and infrastructure while the customer builds the data centers. Expansion toward 1 GW is a later possibility. The amended land agreement removes the December 31 notice-to-proceed deadline, but the subtenant can terminate if additional terms are not agreed by March 31, 2027. Texas Tech may then end the ground lease, and uncredited customer advances may become repayable. A separate December 23 loan amendment, filed December 30, moves the approved-customer-agreement test to January 31, 2027 and provides for a $14.19 million principal payment to release specified collateral. The lender must still accept the customer agreement; the payment reduces later scheduled principal, without lowering near-term installments. These changes advance commercialization and ease immediate deadlines, but do not establish fully funded construction, an issued notice to proceed or operating IT capacity.",
+    "impact_score": 3,
+    "impact_reason": "A 605MW facility-power agreement and revised land and debt conditions materially alter a large Texas project’s delivery prospects; remaining termination and financing tests limit certainty.",
+    "confidence": "The company release and two SEC filings establish announced and contractual stages; customer identity, lender approval and completed delivery are unconfirmed.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
-        "date": "2026-12-31"
+        "title": "Fermi December30 company release",
+        "url": "https://www.businesswire.com/news/home/20261228384639/en/Fermi-Signs-Amended-and-Restated-Ground-Lease-with-The-Texas-Tech-University-System-for-Project-Matador-in-Amarillo-Texas",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Fermi ground-lease Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea0316765-8k_fermi.htm",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Amended ground lease: definitions and section12.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea031676501ex10-1.htm",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Fermi loan-amendment Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/ea0316902-8k_fermi.htm",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Second Omnibus Amendment: sections2,4,5",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/ea031690201ex10-1.htm",
+        "date": "2026-12-30"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "analysis",
+    "event_date": "2026-12-29",
+    "event_date_scope": "Sublease and ground lease; separate loan amendment December23, both filed December30"
   }
 }
