@@ -284,21 +284,89 @@
     "schema_version": 2,
     "items": [
       {
-        "id": "brief-2026-12-31",
+        "id": "fermi-matador-conditional-sublease-20261231",
         "date": "2026-12-31",
-        "impact_score": 1,
-        "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-        "title": "Daily market brief: SemiAnalysis H100 at $3.71",
-        "summary": "The latest observation is dated 2026-12-31 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+        "title": "Fermi signs 605MW sublease, removes land deadline and extends a separate loan test",
+        "summary": "Fermi’s December 30 release announces a sublease with an unnamed investment-grade hyperscaler for phased power delivery from Q3 2027 through Q2 2028. The December 29 ground lease identifies 605 MW of total facility power, including cooling and other loads; Fermi supplies powered pads and infrastructure while the customer builds the data centers. Expansion toward 1 GW is a later possibility. The amended land agreement removes the December 31 notice-to-proceed deadline, but the subtenant can terminate if additional terms are not agreed by March 31, 2027. Texas Tech may then end the ground lease, and uncredited customer advances may become repayable. A separate December 23 loan amendment, filed December 30, moves the approved-customer-agreement test to January 31, 2027 and provides for a $14.19 million principal payment to release specified collateral. The lender must still accept the customer agreement; the payment reduces later scheduled principal, without lowering near-term installments. These changes advance commercialization and ease immediate deadlines, but do not establish fully funded construction, an issued notice to proceed or operating IT capacity.",
+        "impact_score": 3,
+        "impact_reason": "A 605MW facility-power agreement and revised land and debt conditions materially alter a large Texas project’s delivery prospects; remaining termination and financing tests limit certainty.",
+        "confidence": "The company release and two SEC filings establish announced and contractual stages; customer identity, lender approval and completed delivery are unconfirmed.",
         "sources": [
           {
-            "title": "SemiAnalysis H100",
-            "url": "https://gpu-index.semianalysis.com/",
-            "date": "2026-12-31"
+            "title": "Fermi December30 company release",
+            "url": "https://www.businesswire.com/news/home/20261228384639/en/Fermi-Signs-Amended-and-Restated-Ground-Lease-with-The-Texas-Tech-University-System-for-Project-Matador-in-Amarillo-Texas",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Fermi ground-lease Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea0316765-8k_fermi.htm",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Amended ground lease: definitions and section12.01",
+            "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea031676501ex10-1.htm",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Fermi loan-amendment Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/ea0316902-8k_fermi.htm",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Second Omnibus Amendment: sections2,4,5",
+            "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/ea031690201ex10-1.htm",
+            "date": "2026-12-30"
           }
         ],
-        "status": "automated",
-        "kind": "market_brief"
+        "status": "reviewed",
+        "kind": "analysis",
+        "event_date": "2026-12-29",
+        "event_date_scope": "Sublease and ground lease; separate loan amendment December23, both filed December30"
+      },
+      {
+        "id": "nrg-donie-new-generation-ppa-20261231",
+        "date": "2026-12-31",
+        "title": "NRG signs power agreement for planned 1.2GW Texas generation, targeting 2029–30",
+        "summary": "NRG’s December 30 filing reports a December 29 power purchase agreement with an unnamed investment-grade cloud and AI customer. It backs a planned $3.2 billion, two-unit natural gas project near Donie, Texas, supplying approximately 1 GW of data-center load with 200 MW available to ERCOT. The agreement supports expected project earnings for 15 years from commercial operation. First generation is targeted for late 2029 and full contracted capacity for early 2030, subject to development milestones and property-tax agreements. This pairs future demand with new generation, rather than confirming power available today. The load is not disclosed as critical IT capacity, the investment is not contract revenue or cash already spent, and another 2.4 GW at a separate site remains under discussion. Financing, permitting, interconnection and contractual termination risks remain.",
+        "impact_score": 3,
+        "impact_reason": "Gigawatt-scale new generation could materially expand regional AI power supply, but its 2029–30 schedule and development conditions separate the signed agreement from usable compute.",
+        "confidence": "NRG’s SEC filing and furnished release establish the agreement and management targets, without identifying the customer or confirming final delivery.",
+        "sources": [
+          {
+            "title": "NRG Form 8-K, Item8.01",
+            "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_8k.htm",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "NRG December30 project release",
+            "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+            "date": "2026-12-30"
+          }
+        ],
+        "status": "reviewed",
+        "kind": "analysis",
+        "event_date": "2026-12-29",
+        "event_date_scope": "PPA execution; public announcement December30"
+      },
+      {
+        "id": "sk-hynix-hbm4e-production-stage-20261231",
+        "date": "2026-12-31",
+        "title": "SK hynix starts 32GB HBM4E production; qualification and volume ramp remain distinct",
+        "summary": "SK hynix’s December 27 release says it has begun early mass production of eight-layer, 32GB HBM4E, after sampling a twelve-layer, 48GB version in June. The smaller stack responds to changing customer requirements and moves next-generation AI memory beyond sampling. SK hynix reports speeds above 16Gbps per pin and more than 20% better power efficiency than HBM4; these are supplier claims, not independent system benchmarks. Production-grade units are being supplied for customer qualification and system optimization, with volume scaling tied to demand and customer launch schedules. No shipment volume, named accelerator deployment or completed fleet is disclosed. Memory production is an important supply milestone, but it does not establish immediate GPU availability or a proportional improvement in server throughput.",
+        "impact_score": 3,
+        "impact_reason": "A major memory supplier’s next-generation production start matters for accelerator supply; undisclosed volumes and continuing qualification constrain the near-term effect.",
+        "confidence": "An official manufacturer release supports the production milestone; performance and efficiency are company claims and system-level availability is not established.",
+        "sources": [
+          {
+            "title": "SK hynix HBM4E production release",
+            "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+            "date": "2026-12-27"
+          }
+        ],
+        "status": "reviewed",
+        "kind": "analysis",
+        "event_date": "2026-12-27",
+        "event_date_scope": "Company production announcement; reviewed December31"
       },
       {
         "id": "oracle-broadcom-undrawn-vendor-credit-20261230",
