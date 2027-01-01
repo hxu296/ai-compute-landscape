@@ -55,8 +55,9 @@ test('each site series reproduces its year-end and current values, and is a comp
  assert.ok(D.series_start<=D.now_date&&D.series_end>D.now_date);
 });
 
-test('slider months run monthly from 2024 to the last projection and include the retrieval date',()=>{
- const ms=M.months(D);assert.equal(ms[0],'2024-01-31');assert.ok(ms.at(-1).slice(0,7)===D.series_end.slice(0,7)&&ms.at(-1)<='2030-12-31');
+test('slider months run monthly through the 2030 display horizon and include the retrieval date',()=>{
+ const ms=M.months(D);assert.equal(ms[0],'2024-01-31');assert.equal(ms.at(-1).slice(0,7),D.series_end.slice(0,7)<'2030-12'?D.series_end.slice(0,7):'2030-12');
+ for(const [end,last,length] of [['2029-12-31','2029-12-31',72],['2032-12-31','2030-12-31',84]]){const frames=M.months({series_start:'2024-01-01',series_end:end,now_date:'2027-01-01'});assert.equal(frames.at(-1),last);assert.equal(frames.length,length);assert.ok(frames.includes('2027-01-01'));}
  assert.ok(ms.includes(D.now_date));for(let i=1;i<ms.length;i++)assert.ok(ms[i]>ms[i-1]);
  assert.ok(ms.length>=60&&ms.length<=84,String(ms.length));
  // No site is lost at any frame: located columns + unlocated sites always equal the US total.

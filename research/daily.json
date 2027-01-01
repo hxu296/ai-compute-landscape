@@ -2,6 +2,65 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "xcel-hyperscaler-generation-agreement-20270101",
+      "date": "2027-01-01",
+      "title": "Xcel signs 20-year service agreement backed by planned 4.4GW generation",
+      "summary": "Xcel’s December 31 SEC filing discloses a December agreement with an unnamed hyperscaler, supported by approximately 4,400 MW of new generation: 3,000 MW company-owned and 1,400 MW from power purchase agreements. The associated incremental capital investment is approximately $8 billion. The customer is responsible for incremental service costs over the 20-year agreement, with credit protections and applicable regulatory requirements. Xcel expects to seek approval of the agreement and generation resources in 2027. The scale makes power procurement and regulatory execution central to delivery, but generation nameplate is not the data center’s disclosed load or installed IT capacity. The filing gives no customer identity, site, generation mix, commissioning date or final approval. The investment estimate is neither customer-contract revenue nor evidence that construction funding has closed.",
+      "impact_score": 4,
+      "impact_reason": "A single hyperscaler agreement supports a multi-gigawatt generation plan and approximately $8 billion of incremental investment; approval and delivery remain unresolved.",
+      "confidence": "Xcel’s SEC filing supports the signed service agreement and stated resource plan; approval, construction funding and operation are not established.",
+      "sources": [
+        {
+          "title": "Xcel December31 Form 8-K, Item7.01",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+          "date": "2026-12-31"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "event_date_scope": "Service agreement signed in December; exact day undisclosed; filing report date December30, signed December31"
+    },
+    {
+      "id": "starcloud-fcc-conditional-authorization-20270101",
+      "date": "2027-01-01",
+      "title": "FCC conditionally authorizes Starcloud’s planned 88,000-satellite data-center system",
+      "summary": "The FCC’s December 31 order grants Starcloud conditional authority for a system of up to 88,000 satellites. The grant covers backup and emergency radio telemetry, tracking and command; routine connectivity relies on optical links. Those radio operations receive no interference protection and must avoid harmful interference, with federal coordination requirements. The first authorized satellite must be operating by December 30, 2033, followed by 10% of the authorized maximum by 2035, 50% by 2038 and the complete constellation by 2040, all on December 30. These are regulatory deadlines, not Starcloud launch forecasts. The 15-year license begins after certification of the first conforming satellite. Reporting conditions include technical issues affecting orbit control, imposed following anomalies on the separate experimental Starcloud-1. Authorization advances an alternative compute-infrastructure model, but does not establish financing, launch capacity, deployed GPU counts, usable compute power or commercial economics.",
+      "impact_score": 3,
+      "impact_reason": "Conditional authorization at exceptional proposed scale advances orbital compute development, while a long deployment window and unresolved execution limit its near-term supply effect.",
+      "confidence": "The original FCC order establishes the grant’s scope, conditions and deadlines; it does not verify commercial deployment or economics.",
+      "sources": [
+        {
+          "title": "FCC DA26-1400: grant and Memorandum Opinion and Order",
+          "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf",
+          "date": "2026-12-31"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "event_date": "2026-12-31",
+      "event_date_scope": "FCC adoption and release"
+    },
+    {
+      "id": "digipowerx-atm-expansion-model-20270101",
+      "date": "2027-01-01",
+      "title": "Digi Power X adds $95M equity-sale capacity for a conditional compute expansion",
+      "summary": "Digi Power X’s December 31 shareholder letter expands its at-the-market share-sale program by $95 million; that is permission to sell shares, not proceeds received or a commitment to raise the full amount. The additional 8.4 MW toward its 10 MW compute target is illustrative, separate from the already signed 1.6 MW contract. Management models $375 million of GPU acquisition cost, funded by $225 million of customer deposits, $93.75 million of debt and $56.25 million of company capital. These are assumptions, not customer orders, lender commitments or confirmed purchase prices. Deposits would be credited against fees, reducing later cash receipts. The letter’s approximately $151 million contracted average annual revenue at full operation includes $67 million from Alabama Phase 2, still conditional on financing; its $331 million potential total also includes the unsigned expansion target. Project contribution excludes corporate costs, deposit credits, taxes, working capital and maintenance spending, so it is not company profit or a 2027 revenue forecast. The new equity flexibility could help fund expansion but leaves sales, financing, delivery and dilution uncertain.",
+      "impact_score": 3,
+      "impact_reason": "The expanded equity-sale program materially changes a small compute developer’s financing options; most incremental deployment and revenue remain conditional scenarios.",
+      "confidence": "The filed material-change report and attached letter establish the program expansion; model economics are management assumptions rather than secured funding.",
+      "sources": [
+        {
+          "title": "Digi Power X December31 material-change report and shareholder letter",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026134622/ea031707001ex99-1.htm",
+          "date": "2026-12-31"
+        }
+      ],
+      "status": "reviewed",
+      "kind": "analysis",
+      "event_date": "2026-12-31",
+      "event_date_scope": "Program expansion and shareholder-letter publication"
+    },
+    {
       "id": "fermi-matador-conditional-sublease-20261231",
       "date": "2026-12-31",
       "title": "Fermi signs 605MW sublease, removes land deadline and extends a separate loan test",

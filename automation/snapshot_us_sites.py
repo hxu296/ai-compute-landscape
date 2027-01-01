@@ -144,7 +144,7 @@ def build(zip_path, retrieved_utc):
                 years=[y for y, _ in YEARS] + ['now'], series_start=min((p[0] for s in sites for p in s['series']), default=None),
                 series_end=max((d for n in mw for d, _ in mw[n]), default=None), unit='MW facility power (Epoch "Power (MW)"); H100 equivalents as published by Epoch; capex_busd in billions of 2025 USD (Epoch "Total capital cost")',
                 method='Epoch AI frontier data-center tracker, US sites (Country = United States). Each value is the latest dated observation '
-                       'or Epoch projection on or before the date: year end for 2025-2028, the retrieval date for "now"; "final" is the last projected level (to 2030). '
+                       'or Epoch projection on or before the date: year end for 2025-2028, the retrieval date for "now"; "final" is the last projected level in the source timeline. '
                        'A site before its first observation counts 0 MW; a blank cell is skipped, not read as zero. State is parsed from the Address '
                        'field (2-letter code or full state name). Where the address names none, a reviewed override applies only if the site\'s own '
                        'Epoch "Selected Sources" text names the state (state_basis "source text") or the site name does unambiguously ("site name"); '
