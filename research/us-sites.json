@@ -3,9 +3,9 @@
   "source_url": "https://epoch.ai/data/data_centers/data_centers.zip",
   "dataset_url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI)",
-  "retrieved_utc": "2026-12-31T20:31:16+00:00",
-  "now_date": "2026-12-31",
-  "response_sha256": "bee46751c482111d90bd0fccdf25ce44f59a098b1ff2d8218678b579864709f4",
+  "retrieved_utc": "2027-01-01T13:47:43+00:00",
+  "now_date": "2027-01-01",
+  "response_sha256": "caec5f3c8066dabfea5fd786815246f019018f4526ec3b1cf8067b60f6e708c8",
   "years": [
     "2025",
     "2026",
@@ -15,13 +15,14 @@
     "now"
   ],
   "series_start": "2021-01-01",
-  "series_end": "2030-03-30",
+  "series_end": "2032-12-31",
   "unit": "MW facility power (Epoch \"Power (MW)\"); H100 equivalents as published by Epoch; capex_busd in billions of 2025 USD (Epoch \"Total capital cost\")",
   "method": "Epoch AI frontier data-center tracker, US sites (Country = United States). Each value is the latest dated observation or Epoch projection on or before the date: year end for 2025-2028, the retrieval date for \"now\"; \"final\" is the last projected level (to 2030). A site before its first observation counts 0 MW; a blank cell is skipped, not read as zero. State is parsed from the Address field (2-letter code or full state name). Where the address names none, a reviewed override applies only if the site's own Epoch \"Selected Sources\" text names the state (state_basis \"source text\") or the site name does unambiguously (\"site name\"); the supporting text is kept in state_evidence. Sites with no supported state keep state null and are listed in \"unlocated\". Power is Epoch facility power (\"Power (MW)\" in data_center_timelines.csv); the \"Current power (MW)\" column of data_centers.csv is IT power and is not used. Each site also carries \"series\": its facility MW at every dated change (latest observation on or before a date gives the level); dates after the retrieval date are Epoch projections. \"capex_busd\" and \"capex_series\" are Epoch's estimated total capital cost (compute + construction, billions of 2025 USD, rounded to 0.01) by the same rule; they are Epoch model estimates, not company-reported spend. A blank cell is skipped, not read as zero. Covers tracked frontier campuses only, not every data center. Planned levels are Epoch projections and can slip.",
-  "us_sites": 80,
-  "unlocated": 1,
+  "us_sites": 81,
+  "unlocated": 2,
   "unlocated_sites": [
-    "Anthropic Barber Lake"
+    "Anthropic Barber Lake",
+    "PORTS-Pike Technology Campus"
   ],
   "state_overrides": [
     "Google Kansas City East",
@@ -40,25 +41,25 @@
       "mw": {
         "2025": 805.0,
         "2026": 2716.8,
-        "2027": 6450.3,
-        "2028": 9422.3,
-        "final": 9622.3,
+        "2027": 6652.3,
+        "2028": 9212.3,
+        "final": 9412.3,
         "now": 2716.8
       },
       "h100e": {
         "2025": 678401,
         "2026": 2439410,
-        "2027": 10189486,
-        "2028": 17107882,
-        "final": 17267434,
+        "2027": 10649314,
+        "2028": 16749115,
+        "final": 16908667,
         "now": 2439410
       },
       "capex_busd": {
         "2025": 22.58,
         "2026": 74.8,
-        "2027": 180.45,
-        "2028": 260.03,
-        "final": 265.03,
+        "2027": 186.28,
+        "2028": 256.1,
+        "final": 261.1,
         "now": 74.8
       },
       "largest": "OpenAI Stargate Shackelford"
@@ -877,35 +878,114 @@
     },
     "unlocated": {
       "name": "No state in address",
-      "sites": 1,
+      "sites": 2,
       "mw": {
         "2025": 0.0,
         "2026": 244.0,
         "2027": 300.0,
-        "2028": 300.0,
-        "final": 300.0,
+        "2028": 1100.0,
+        "final": 10300.0,
         "now": 244.0
       },
       "h100e": {
         "2025": 0,
         "2026": 234462,
         "2027": 288530,
-        "2028": 288530,
-        "final": 288530,
+        "2028": 2158161,
+        "final": 53345630,
         "now": 234462
       },
       "capex_busd": {
         "2025": 0.0,
         "2026": 6.36,
         "2027": 7.84,
-        "2028": 7.84,
-        "final": 7.84,
+        "2028": 32.16,
+        "final": 311.81,
         "now": 6.36
       },
-      "largest": "Anthropic Barber Lake"
+      "largest": "PORTS-Pike Technology Campus"
     }
   },
   "sites": [
+    {
+      "name": "PORTS-Pike Technology Campus",
+      "owner": "OpenAI",
+      "users": "OpenAI",
+      "city": null,
+      "state": null,
+      "state_basis": null,
+      "state_evidence": null,
+      "address": null,
+      "mw": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 0.0,
+        "2028": 800.0,
+        "final": 10000.0,
+        "now": 0.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 0,
+        "2028": 1869631,
+        "final": 53057100,
+        "now": 0
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 0.0,
+        "2028": 24.32,
+        "final": 303.97,
+        "now": 0.0
+      },
+      "observations": 7,
+      "series": [
+        [
+          "2028-12-31",
+          800.0
+        ],
+        [
+          "2029-12-31",
+          2941.0
+        ],
+        [
+          "2030-12-31",
+          5294.0
+        ],
+        [
+          "2031-12-31",
+          7647.0
+        ],
+        [
+          "2032-12-31",
+          10000.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2028-12-31",
+          24.32
+        ],
+        [
+          "2029-12-31",
+          89.4
+        ],
+        [
+          "2030-12-31",
+          160.92
+        ],
+        [
+          "2031-12-31",
+          232.44
+        ],
+        [
+          "2032-12-31",
+          303.97
+        ]
+      ]
+    },
     {
       "name": "Microsoft Fairwater Wisconsin",
       "owner": "Microsoft",
@@ -1720,53 +1800,6 @@
       ]
     },
     {
-      "name": "OpenAI Stargate Milam",
-      "owner": "Softbank",
-      "users": "OpenAI",
-      "city": null,
-      "state": "TX",
-      "state_basis": "source text",
-      "state_evidence": "Selected Sources: \"milam-county-texas\"",
-      "address": null,
-      "mw": {
-        "2025": 0.0,
-        "2026": 0.0,
-        "2027": 0.0,
-        "2028": 1200.0,
-        "final": 1200.0,
-        "now": 0.0
-      },
-      "h100e": {
-        "2025": 0,
-        "2026": 0,
-        "2027": 0,
-        "2028": 2496210,
-        "final": 2496210,
-        "now": 0
-      },
-      "capex_busd": {
-        "2025": 0.0,
-        "2026": 0.0,
-        "2027": 0.0,
-        "2028": 32.46,
-        "final": 32.46,
-        "now": 0.0
-      },
-      "observations": 4,
-      "series": [
-        [
-          "2028-12-31",
-          1200.0
-        ]
-      ],
-      "capex_series": [
-        [
-          "2028-12-31",
-          32.46
-        ]
-      ]
-    },
-    {
       "name": "OpenAI Stargate Abilene",
       "owner": "Oracle",
       "users": "OpenAI",
@@ -1984,6 +2017,69 @@
         [
           "2028-09-29",
           31.82
+        ]
+      ]
+    },
+    {
+      "name": "OpenAI Stargate Milam",
+      "owner": "Softbank",
+      "users": "OpenAI",
+      "city": null,
+      "state": "TX",
+      "state_basis": "source text",
+      "state_evidence": "Selected Sources: \"milam-county-texas\"",
+      "address": null,
+      "mw": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 202.0,
+        "2028": 990.0,
+        "final": 990.0,
+        "now": 0.0
+      },
+      "h100e": {
+        "2025": 0,
+        "2026": 0,
+        "2027": 459828,
+        "2028": 2137443,
+        "final": 2137443,
+        "now": 0
+      },
+      "capex_busd": {
+        "2025": 0.0,
+        "2026": 0.0,
+        "2027": 5.83,
+        "2028": 28.53,
+        "final": 28.53,
+        "now": 0.0
+      },
+      "observations": 7,
+      "series": [
+        [
+          "2027-12-31",
+          202.0
+        ],
+        [
+          "2028-06-30",
+          405.0
+        ],
+        [
+          "2028-12-31",
+          990.0
+        ]
+      ],
+      "capex_series": [
+        [
+          "2027-12-31",
+          5.83
+        ],
+        [
+          "2028-06-30",
+          11.67
+        ],
+        [
+          "2028-12-31",
+          28.53
         ]
       ]
     },
