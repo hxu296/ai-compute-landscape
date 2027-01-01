@@ -152,8 +152,8 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2027-01-01T13:47:42.196223+00:00",
-        "last_success": "2027-01-01T13:47:42.196223+00:00",
+        "checked_at": "2027-01-01T20:51:10.372661+00:00",
+        "last_success": "2027-01-01T20:51:10.372661+00:00",
         "max_age_days": 1,
         "sha256": "498a56f67a971a68145a70d84aefe08e8b6bf647cd0965eb0a670ca3396aa137",
         "url": "https://data-api.compute-index.com/public/indices"
@@ -272,8 +272,8 @@
       ],
       "health": {
         "state": "ok",
-        "checked_at": "2027-01-01T13:47:42.196223+00:00",
-        "last_success": "2027-01-01T13:47:42.196223+00:00",
+        "checked_at": "2027-01-01T20:51:10.372661+00:00",
+        "last_success": "2027-01-01T20:51:10.372661+00:00",
         "max_age_days": 0,
         "sha256": "b8f3e3126fa88d8cfbfe181360f8c903c94c5f6d81ed2313756a7eab9c475c88",
         "url": "https://gpu-index.semianalysis.com/api/public-data"
@@ -2245,7 +2245,7 @@
       }
     ]
   },
-  "checked_at": "2027-01-01T13:47:42.196223+00:00",
+  "checked_at": "2027-01-01T20:51:10.372661+00:00",
   "market_checks": [
     {
       "name": "Compute Desk H100",

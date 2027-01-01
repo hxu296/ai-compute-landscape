@@ -1,18 +1,18 @@
 {
-  "checked_at": "2027-01-01T13:47:42.196223+00:00",
+  "checked_at": "2027-01-01T20:51:10.372661+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2027-01-01T13:47:42.196223+00:00",
-      "last_success": "2027-01-01T13:47:42.196223+00:00",
+      "checked_at": "2027-01-01T20:51:10.372661+00:00",
+      "last_success": "2027-01-01T20:51:10.372661+00:00",
       "max_age_days": 1,
       "sha256": "498a56f67a971a68145a70d84aefe08e8b6bf647cd0965eb0a670ca3396aa137",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2027-01-01T13:47:42.196223+00:00",
-      "last_success": "2027-01-01T13:47:42.196223+00:00",
+      "checked_at": "2027-01-01T20:51:10.372661+00:00",
+      "last_success": "2027-01-01T20:51:10.372661+00:00",
       "max_age_days": 0,
       "sha256": "b8f3e3126fa88d8cfbfe181360f8c903c94c5f6d81ed2313756a7eab9c475c88",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
@@ -253,20 +253,22 @@
     }
   ],
   "headline": {
-    "id": "brief-2027-01-01",
+    "id": "xcel-hyperscaler-generation-agreement-20270101",
     "date": "2027-01-01",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.71",
-    "summary": "The latest observation is dated 2027-01-01 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "Xcel signs 20-year service agreement backed by planned 4.4GW generation",
+    "summary": "Xcel’s December 31 SEC filing discloses a December agreement with an unnamed hyperscaler, supported by approximately 4,400 MW of new generation: 3,000 MW company-owned and 1,400 MW from power purchase agreements. The associated incremental capital investment is approximately $8 billion. The customer is responsible for incremental service costs over the 20-year agreement, with credit protections and applicable regulatory requirements. Xcel expects to seek approval of the agreement and generation resources in 2027. The scale makes power procurement and regulatory execution central to delivery, but generation nameplate is not the data center’s disclosed load or installed IT capacity. The filing gives no customer identity, site, generation mix, commissioning date or final approval. The investment estimate is neither customer-contract revenue nor evidence that construction funding has closed.",
+    "impact_score": 4,
+    "impact_reason": "A single hyperscaler agreement supports a multi-gigawatt generation plan and approximately $8 billion of incremental investment; approval and delivery remain unresolved.",
+    "confidence": "Xcel’s SEC filing supports the signed service agreement and stated resource plan; approval, construction funding and operation are not established.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
-        "date": "2027-01-01"
+        "title": "Xcel December31 Form 8-K, Item7.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+        "date": "2026-12-31"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "analysis",
+    "event_date_scope": "Service agreement signed in December; exact day undisclosed; filing report date December30, signed December31"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_utc": "2027-01-01T13:47:43+00:00",
+  "retrieved_utc": "2027-01-01T20:51:11+00:00",
   "method": "One run per model: across GB200 and GB300 NVL72, the AgentX run with the highest output tokens/s per physical GPU above 50 tokens/s/user (reciprocal P90 ITL). Fixed-rate whole-group extrapolation; no quality equivalence or uncached-prefill calibration.",
   "api_contract_url": "https://inferencex.semianalysis.com/api",
   "query_manifest": {
