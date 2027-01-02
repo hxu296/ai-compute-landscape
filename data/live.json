@@ -284,21 +284,84 @@
     "schema_version": 2,
     "items": [
       {
-        "id": "brief-2027-01-02",
+        "id": "us-chip-export-unsigned-enactment-report-20270102",
         "date": "2027-01-02",
-        "impact_score": 1,
-        "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-        "title": "Daily market brief: SemiAnalysis H100 at $3.71",
-        "summary": "The latest observation is dated 2027-01-02 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+        "title": "Schumer reports chip export package became law; cloud-access rules still pending",
+        "summary": "Schumer’s January 2 Senate statement reports that the export-control package became law without the President’s signature. The GovInfo tracker checked today still stops at December 21 presentment, with its last update dated December 30; the enactment report and the lagging status record remain distinct. The enrolled S.6088 text starts country-of-concern chip licensing requirements at enactment and prohibits a general license for that requirement. Its separate section 1758A(f) directs BIS to publish final remote-access licensing regulations within 60 days, including cloud access at an aggregate compute threshold BIS must determine. Today’s Federal Register review did not identify that implementing rule. This is a major shift for cross-border compute access, but the statement does not establish that cloud rules are already operational, how a particular customer is treated, or any quantified loss of installed capacity. The earlier passage analysis retains its original date.",
+        "impact_score": 4,
+        "impact_reason": "A primary congressional statement reports enactment of a broad chip-export framework; cloud implementation and the official status-record update remain separate milestones.",
+        "confidence": "High confidence in the dated Senate statement and enrolled text. Enactment is attributed to Schumer; the retrieved GovInfo tracker has not yet recorded it, and no implementing cloud rule was identified.",
         "sources": [
           {
-            "title": "SemiAnalysis H100",
-            "url": "https://gpu-index.semianalysis.com/",
+            "title": "Schumer January2 statement reporting unsigned enactment",
+            "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-export-control-legislation-finally-becoming-law",
             "date": "2027-01-02"
+          },
+          {
+            "title": "S.6088 enrolled text, section2",
+            "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+            "date": "2026-12-21"
+          },
+          {
+            "title": "GovInfo bill-status record, last updated December30",
+            "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+            "date": "2026-12-30"
           }
         ],
-        "status": "automated",
-        "kind": "market_brief"
+        "status": "reviewed",
+        "kind": "analysis",
+        "event_date": "2027-01-02",
+        "event_date_scope": "Date of Schumer’s statement reporting unsigned enactment; the official status tracker still records December21 presentment"
+      },
+      {
+        "id": "sharon-ai-recontracting-financing-20270102",
+        "date": "2027-01-02",
+        "title": "Sharon AI replaces GPU business after export-rule terminations and signs $330M financing",
+        "summary": "Sharon AI’s December 30 release discloses a $920 million, 4.75-year contract for about 10.6 MW with an unnamed U.S. AI customer. Its required $230 million prepayment is intended to repay cluster debt, not additive revenue or confirmed cash received. The agreement replaces affected business: after export-rule terminations and new agreements, total contract value fell from $9.6 billion in November to $8.9 billion. A further 27 MW recontracting illustration is unsigned. Separately, the company signed $330 million of share-and-warrant financing anchored by Oaktree-managed funds. The 8-K targets January 6 closing, subject to conditions, with a January 22 outside date. The first 80 MW at Albury is targeted for the second half of 2027. Sharon’s agreed $100 million investment in developer Barry AI is included in Barry’s $180 million initial financing; a separate $100 million expansion commitment remains conditional. The transactions show customer replacement and funding progress, while leaving dilution, closing, debt and delivery risks. Contract value is neither recognized revenue nor evidence of additional operating GPUs.",
+        "impact_score": 3,
+        "impact_reason": "Material contract replacement and a signed equity financing change a regional neocloud’s funding and customer mix; recontracting, financing close and new capacity remain conditional.",
+        "confidence": "The original December30 SEC-furnished releases and financing 8-K support the terms and portfolio changes; customer identity, cash receipt and delivery are not independently established.",
+        "sources": [
+          {
+            "title": "Sharon AI December30 customer-contract release, Exhibit99.1",
+            "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Sharon AI December30 financing Form8-K, Item1.01",
+            "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/form8-k.htm",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Sharon AI December30 Albury financing release, Exhibit99.1",
+            "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/ex99-1.htm",
+            "date": "2026-12-30"
+          }
+        ],
+        "status": "reviewed",
+        "kind": "analysis",
+        "event_date": "2026-12-30",
+        "event_date_scope": "Customer-contract announcement and securities purchase agreement; January2 editorial analysis, with financing closing and Albury delivery still future"
+      },
+      {
+        "id": "macquarie-anthropic-staged-lease-20270102",
+        "date": "2027-01-02",
+        "title": "Macquarie’s Anthropic lease separates energized power from staged 2027–28 billing",
+        "summary": "Macquarie Technology Group’s December 15 disclosure gives an Anthropic subsidiary the full IC3 SuperWest building in Sydney for an initial 15 years. Phase 1’s shell and initial 7 MW fitout were completed in September, but billing is expected in June 2027; Phase 2 billing is expected in September 2027 and the final 36 MW by the end of FY28. Energized end-state power does not establish delivered compute. The approximately A$1.1 billion build includes customer fitout and excludes funding costs. Signed A$950 million corporate facilities replace A$500 million facilities, adding A$450 million, and remain subject to financial-close conditions. They combine with other funding sources rather than proving the entire project cost is already funded. The approximately A$230 million annual accounting EBITDA estimate is conditional on full delivery; initial full-phase cash base rent is about A$190 million. The lease improves demand visibility, while billing, accounting earnings and installed IT capacity remain different measures.",
+        "impact_score": 3,
+        "impact_reason": "A long-term dedicated Anthropic lease and enlarged corporate facilities support a substantial Sydney build; staged billing and financial-close conditions constrain immediate supply implications.",
+        "confidence": "The original December15 company disclosure supports the lease, construction stages, funding conditions and financial definitions; operating GPUs and customer equipment deployment are not disclosed.",
+        "sources": [
+          {
+            "title": "Macquarie December15 IC3 SuperWest customer contract and funding",
+            "url": "https://www.macquarietechnologygroup.com/wp-content/uploads/2026/12/MAQ-signs-IC3-SuperWest-customer-contract-and-secure-funding.pdf",
+            "date": "2026-12-15"
+          }
+        ],
+        "status": "reviewed",
+        "kind": "analysis",
+        "event_date": "2026-12-15",
+        "event_date_scope": "Lease and funding announcement; initial shell and7MW fitout completed September2026; billing targets run through FY28"
       },
       {
         "id": "xcel-hyperscaler-generation-agreement-20270101",
