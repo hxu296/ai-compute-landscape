@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_url": "https://epoch.ai/data/data_centers/data_centers.zip",
-  "retrieved_utc": "2027-01-02T13:47:58+00:00",
-  "response_sha256": "8eaa801029c8b0bf7f85d958a575500a4ce15a5f4cf3a4ce169ae2df4cfab813",
+  "retrieved_utc": "2027-01-02T18:56:26+00:00",
+  "response_sha256": "800efd2b9b589251f013e093a1dfea41852845ed7ea523753f05c9b81c2e6488",
   "years": [
     "2025",
     "2026",

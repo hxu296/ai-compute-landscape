@@ -1,18 +1,18 @@
 {
-  "checked_at": "2027-01-02T13:47:58.244781+00:00",
+  "checked_at": "2027-01-02T18:56:25.294103+00:00",
   "sources": {
     "compute_desk": {
       "state": "ok",
-      "checked_at": "2027-01-02T13:47:58.244781+00:00",
-      "last_success": "2027-01-02T13:47:58.244781+00:00",
+      "checked_at": "2027-01-02T18:56:25.294103+00:00",
+      "last_success": "2027-01-02T18:56:25.294103+00:00",
       "max_age_days": 2,
       "sha256": "498a56f67a971a68145a70d84aefe08e8b6bf647cd0965eb0a670ca3396aa137",
       "url": "https://data-api.compute-index.com/public/indices"
     },
     "semianalysis": {
       "state": "ok",
-      "checked_at": "2027-01-02T13:47:58.244781+00:00",
-      "last_success": "2027-01-02T13:47:58.244781+00:00",
+      "checked_at": "2027-01-02T18:56:25.294103+00:00",
+      "last_success": "2027-01-02T18:56:25.294103+00:00",
       "max_age_days": 0,
       "sha256": "39584b9d96d63499fa52d7a494f0917496242eb1755d5fff174e7013e30ed9d1",
       "url": "https://gpu-index.semianalysis.com/api/public-data"
@@ -253,20 +253,33 @@
     }
   ],
   "headline": {
-    "id": "brief-2027-01-02",
+    "id": "us-chip-export-unsigned-enactment-report-20270102",
     "date": "2027-01-02",
-    "impact_score": 1,
-    "impact_reason": "Routine benchmark reading; not an independently reviewed major news event.",
-    "title": "Daily market brief: SemiAnalysis H100 at $3.71",
-    "summary": "The latest observation is dated 2027-01-02 and measures spot-contract composite. This dated benchmark is not a bookable retail offer or a report of a new contract. Other company and fleet facts retain their original observation dates.",
+    "title": "Schumer reports chip export package became law; cloud-access rules still pending",
+    "summary": "Schumer’s January 2 Senate statement reports that the export-control package became law without the President’s signature. The GovInfo tracker checked today still stops at December 21 presentment, with its last update dated December 30; the enactment report and the lagging status record remain distinct. The enrolled S.6088 text starts country-of-concern chip licensing requirements at enactment and prohibits a general license for that requirement. Its separate section 1758A(f) directs BIS to publish final remote-access licensing regulations within 60 days, including cloud access at an aggregate compute threshold BIS must determine. Today’s Federal Register review did not identify that implementing rule. This is a major shift for cross-border compute access, but the statement does not establish that cloud rules are already operational, how a particular customer is treated, or any quantified loss of installed capacity. The earlier passage analysis retains its original date.",
+    "impact_score": 4,
+    "impact_reason": "A primary congressional statement reports enactment of a broad chip-export framework; cloud implementation and the official status-record update remain separate milestones.",
+    "confidence": "High confidence in the dated Senate statement and enrolled text. Enactment is attributed to Schumer; the retrieved GovInfo tracker has not yet recorded it, and no implementing cloud rule was identified.",
     "sources": [
       {
-        "title": "SemiAnalysis H100",
-        "url": "https://gpu-index.semianalysis.com/",
+        "title": "Schumer January2 statement reporting unsigned enactment",
+        "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-export-control-legislation-finally-becoming-law",
         "date": "2027-01-02"
+      },
+      {
+        "title": "S.6088 enrolled text, section2",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "GovInfo bill-status record, last updated December30",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+        "date": "2026-12-30"
       }
     ],
-    "status": "automated",
-    "kind": "market_brief"
+    "status": "reviewed",
+    "kind": "analysis",
+    "event_date": "2027-01-02",
+    "event_date_scope": "Date of Schumer’s statement reporting unsigned enactment; the official status tracker still records December21 presentment"
   }
 }
